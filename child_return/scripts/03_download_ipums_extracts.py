@@ -12,6 +12,7 @@ client = IpumsApiClient(os.environ["IPUMS_API_KEY"])
 for name in sys.argv[1:] or list(ids):
     e = ids[name]; d = OUT / f"ipums_{name}"; d.mkdir(exist_ok=True)
     if not list(d.glob("*.dat.gz")):
+        client.wait_for_extract(e["id"], collection=e["collection"])
         client.download_extract(e["id"], e["collection"], download_dir=d)
     ddi = readers.read_ipums_ddi(next(d.glob("*.xml")))
     pq = d / f"{name}.parquet"
