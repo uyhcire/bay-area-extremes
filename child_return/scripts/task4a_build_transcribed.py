@@ -263,6 +263,56 @@ for lab, b, d, imr, nmr in WB134:
     add(**base, measure="neonatal deaths (under 1 month) per 1,000 live births", value=f"{nmr:.1f}",
         value_all_groups="44.4", n_births_or_cases=f"{b} live births", age_span="0-1 month")
 
+# ---------------------------------------------------------------- Rochester 1923 (Baltimore; mother's literacy)
+RO = dict(
+    source_short="Rochester 1923 (Children's Bureau Pub. 119, Baltimore)",
+    full_citation=("Rochester A. Infant Mortality: Results of a Field Study in Baltimore, Md., Based on Births in "
+                   "One Year. U.S. Department of Labor, Children's Bureau Publication No. 119. Washington: GPO, 1923."),
+    url="https://archive.org/download/infantmortalityr00roch/infantmortalityr00roch.pdf",
+    data_years="live births in 1915 (Baltimore, Md.)",
+)
+RO127 = [  # group, lit births, lit deaths, lit rate, illit births, illit deaths, illit rate
+    ("All mothers", 9746, 979, 100.5, 1041, 136, 130.6),
+    ("Native white mothers", 6610, 622, 94.1, 127, 24, 189.0),
+    ("Foreign-born white mothers", 1987, 174, 87.6, 761, 89, 117.0),
+    ("Colored mothers", 1149, 183, 159.3, 153, 23, 150.3),
+]
+chk("Rochester T127 literate births sum", 6610 + 1987 + 1149 == 9746)
+chk("Rochester T127 literate deaths sum", 622 + 174 + 183 == 979)
+chk("Rochester T127 illiterate births sum", 127 + 761 + 153 == 1041)
+chk("Rochester T127 illiterate deaths sum", 24 + 89 + 23 == 136)
+for grp, lb, ld, lr, ib, idd, ir in RO127:
+    for lab, b, d, r in (("Literate mothers", lb, ld, lr), ("Illiterate mothers", ib, idd, ir)):
+        chk(f"Rochester T127 rate {grp} {lab}", abs(d / b * 1000 - r) < 0.06, f"{d/b*1000:.2f} vs {r}")
+        add(**RO, table_or_page="Table 127, p.332 (group header rows)",
+            population=f"{grp}; legitimate live births in Baltimore, 1915", parent="mother",
+            schooling_category_as_published=lab + " (literacy = able to read and write; not years of schooling)",
+            measure="infant deaths per 1,000 live births", value=f"{r:.1f}", value_all_groups="",
+            n_births_or_cases=f"{b} live births; {d} infant deaths", age_span="0-1",
+            transcription_check="Read from 150-dpi scan image; deaths/births x 1,000 reproduces each printed rate; "
+                                "native white + foreign-born white + colored births and deaths sum exactly to the "
+                                "'All mothers' row.",
+            notes="No literate+illiterate combined rate is printed in this table. One city, one birth year. "
+                  "Rows by father's earnings within literacy (same table) not transcribed.")
+RO128 = [("Total", 118, 119.9), ("Native white mothers", 23, 14.9), ("Jewish mothers", 8, 7.2),
+         ("Polish mothers", 38, 44.4), ("Italian mothers", 19, 18.0),
+         ("All other foreign-born white mothers", 11, 12.9), ("Colored mothers", 19, 22.5)]
+chk("Rochester T128 actual sum", sum(r[1] for r in RO128[1:]) == 118)
+chk("Rochester T128 expected sum", abs(sum(r[2] for r in RO128[1:]) - 119.9) < 0.05)
+for grp, act, exp in RO128:
+    for meas, v in (("actual infant deaths among infants of illiterate mothers", str(act)),
+                    ("expected infant deaths among infants of illiterate mothers (at rates of all infants in the "
+                     "same nationality and father's-earnings group)", f"{exp:.1f}")):
+        add(**RO, table_or_page="Table 128, p.333",
+            population=f"{grp}; births in 1915 to illiterate mothers, Baltimore (father's earnings 'none'/'not reported' omitted)",
+            parent="mother", schooling_category_as_published="Illiterate mothers",
+            measure=meas, value=v, value_all_groups="", n_births_or_cases="997 live births to illiterate mothers in total (1,041 less 44 omitted)" if grp == "Total" else "",
+            age_span="0-1",
+            transcription_check="Read from 220-dpi crop of scan; group actual deaths sum to 118 and expected to 119.9 "
+                                "as printed; 118 = 136 (Table 127) less the 18 omitted deaths stated in the footnote.",
+            notes="Source prints actual and expected deaths, not their ratio. Standardised for mother's color/"
+                  "nationality and father's earnings.")
+
 # ---------------------------------------------------------------- Mare 1982
 MA = dict(
     source_short="Mare 1982 (AJPH)",

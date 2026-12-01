@@ -41,3 +41,6 @@ i=505; for h in 693f66ef37d7/amjph00515-0043 0a828624c2ed/amjph00515-0044 8413d2
 i=560; for h in b088ce2ddbb9/amjph00515-0098 eb3afa05f369/amjph00515-0099 0359117b8045/amjph00515-0100 \
   277f75f13a32/amjph00515-0101 1e2c259f359e/amjph00515-0102; do
   pmc singh_yu1996_youth $i "452f/1380561/$h"; i=$((i+1)); done  # Singh & Yu 1996b, PMC1380561
+# Rochester 1923, Children's Bureau Pub. 119 (Baltimore; infant mortality by mother's literacy)
+get rochester1923 infantmortalityr00roch.pdf https://archive.org/download/infantmortalityr00roch/infantmortalityr00roch.pdf
+get rochester1923 infantmortalityr00roch_djvu.txt https://archive.org/download/infantmortalityr00roch/infantmortalityr00roch_djvu.txt

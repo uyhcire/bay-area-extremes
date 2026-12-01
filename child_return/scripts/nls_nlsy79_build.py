@@ -148,7 +148,11 @@ def main(sel_csv, wide_pq, out_pq, out_map):
             d['income_year_source'] = 'survey_year_minus_1'
         d['income_year'] = iy.astype(int)
         cy = col(sel, 'interview_year', y)
-        d['interview_year'] = g(cy).where(g(cy) > 0).astype(float) if cy is not None else np.nan
+        if cy is not None:
+            iv = g(cy).where(g(cy) > 0).astype(float)
+            d['interview_year'] = iv.where(~(iv < 100), iv + 1900)   # the 1993 round stores a 2-digit year (93)
+        else:
+            d['interview_year'] = np.nan
 
         # wages
         d['incwage'] = wraw.where(wraw >= 0).astype(float)
