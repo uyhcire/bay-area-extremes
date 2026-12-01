@@ -297,7 +297,9 @@ def wmean(x, w):
 def validate(y, df, info):
     w = df["wgt"]
     out = {"year": y, "income_year": y - 1, "regime": regime(y), "n_persons_14plus": len(df),
-           "n_age_lt14_kept": int((df.age < 14).sum()),
+           "n_age_lt14_dropped": info.get("n_lt14", 0),
+           "n_records_skipped_blank_cps": info["dropped"],
+           "wgt_sum_income_nonmissing_millions": round(w[df.incwage.notna()].sum() / 1e6, 3),
            "wgt_sum_millions": round(w.sum() / 1e6, 3),
            "n_negative_wgt": int((w < 0).sum()),
            "n_armed_forces": int(df.armed_forces.sum()),
@@ -330,6 +332,23 @@ def validate(y, df, info):
     return out
 
 
+NOTES = {
+    1962: "Combined CPS-OCG file, persons 14+ only. Rotation groups 4 and 8 (18,180 persons) were not in the income sample: "
+          "income NaN, income_sample=0; wgt is the full-sample weight (sum 127.5M), income-sample weights sum to ~95.4M. "
+          "Weight decimals not stated in codebook (2 inferred). Losses all end in digit 5 (e.g. -1005), floor -9995; delivered as recorded.",
+    1964: "File holds only the 6 income-sample rotation groups (1,2,3,5,6,7); weights sum to full population. Losses end in digit 5, floor -9995.",
+    1966: "WEIGHT LEVEL ANOMALY: weights sum to 271.6M = 2x population. 110,055 persons (vs ~72k expected); two weight clusters by PSU "
+          "(~71k persons at ~1,850 and ~38k persons at ~3,000-4,000, each summing to ~1x population; 340 vs 118 PSU codes). "
+          "Consistent with two separately full-weighted samples in one file. Shares/means look continuous with 1964 and 1967; do not use weighted totals without rescaling. "
+          "Not explained in the codebook. Losses end in digit 5, floor -9995.",
+    1967: "WEIGHT LEVEL ANOMALY: weights sum to 90.3M = ~0.66x population; 68,676 persons with all 8 rotation groups, all PSU ranges and regions present in "
+          "normal proportions (file looks like a ~2/3 subset carrying full-sample weights). Shares/means continuous with adjacent years; "
+          "do not use weighted totals without rescaling. Not explained in the codebook. Losses end in digit 5, floor -9995.",
+    1974: "Codebook control counts (cpsmar1973-1975.pdf p.68): civilian 14+ 99,467 + Armed Forces 662 = 100,129 persons, weighted 156,217,123.91 + 1,067,146.91 = 157,284,270.82 -> reproduced exactly.",
+    1976: "Codebook (cpsmar1976.pdf p.5) states 135,351 person records and 49,212 family records -> reproduced exactly.",
+}
+
+
 def main():
     os.makedirs(OUTDIR, exist_ok=True)
     os.makedirs(REPDIR, exist_ok=True)
@@ -346,8 +365,10 @@ def main():
     for y in YEARS:
         df, info = parse(y)
         n_lt14 = int((df.age < 14).sum())
-        v = validate(y, df, info)
+        info["n_lt14"] = n_lt14
         df = df[df.age >= 14]
+        v = validate(y, df, info)
+        v["notes"] = NOTES.get(y, "")
         frames.append(df)
         val.append(v)
         print(f"{y}: persons14+={len(df):7d} (age<14 dropped {n_lt14}) wsum={v['wgt_sum_millions']:8.2f}M male={v['share_male_w']:.3f} "
