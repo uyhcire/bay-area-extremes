@@ -24,8 +24,8 @@ Task 1 was first built on key-free public CPS files (NBER raw March files for 19
 CEPR uniform extracts for 1980-2018, Census Bureau public-use files for 2019-2026) and then
 rerun on IPUMS CPS. The public route is kept as a fallback (`CPS_ROUTE=public`), and
 `cps_ipums_vs_public.csv` compares the two cell by cell: for all-education cells the median
-ratio of mean wages is 1.000 in every period, with a range of 0.99-1.01 from income year 1971
-on and 0.92-1.07 before, where the NBER files lack survey years 1963, 1965 and 1970.
+ratio of mean wages is 1.000 in every period, with a range of 0.99-1.03 from income year 1971
+on and 0.92-1.06 before, where the NBER files lack survey years 1963, 1965 and 1970.
 Education-group cells differ by more than 5% in 169 of 2,459 cases, mostly small cells and
 differences in how the two sources class 12th grade without a diploma. NHIS was replaced with
 CDC's public NHIS and linked mortality files.
