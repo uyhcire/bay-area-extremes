@@ -16,6 +16,7 @@ Conventions (see notes/methods_note.md):
   ACS:          t = survey year; a = age at interview; b = t - a; deflator = mean CPI(t-1, t)
   cohort c = b in [c-2, c+2]; cells pool the birth years observed at that age.
 """
+import os
 from pathlib import Path
 import duckdb, numpy as np, pandas as pd
 
@@ -183,6 +184,60 @@ def load_cps():
     return d[["source", "svy", "t", "a", "cpi_p", "sex", "educ4", "nat", "inst", "w", "wage", "se", "tcw", "tcs"]]
 
 
+def load_cps_ipums():
+    """IPUMS CPS ASEC 1962-2026 (extract `cps` in 01_submit_ipums_extracts.py)."""
+    d = con.sql(f"""select YEAR, ASECWT, HFLAG, AGE, SEX, BPL, EDUC, INCWAGE, INCBUS, INCFARM, INCLONGJ, OINCWAGE
+                    from '{RAW}/ipums_cps/cps.parquet' where AGE between 16 and 65 and ASECWT > 0""").df()
+    d["svy"] = d.YEAR.astype(int); d["t"] = d.svy - 1; d["a"] = d.AGE.astype(int)
+    d["cpi_p"] = d.t.map(CPI)
+    d["sex"] = np.where(d.SEX == 1, "M", "F")
+    d["nat"] = np.where(d.BPL.isna(), np.nan, (d.BPL == 9900).astype(float))   # BPL asked from 1994; 9900 = U.S.
+    d["inst"] = False
+    d["w"] = np.where(d.svy == 2014, d.ASECWT / 2, d.ASECWT)   # 2014: two subsamples, each weighted to the population
+    e = d.EDUC
+    d["educ4"] = np.select([(e >= 2) & (e <= 71), (e == 72) | (e == 73), (e >= 80) & (e <= 100), (e >= 110) & (e < 999)],
+                           EDUCS, default=None)
+    d.loc[e.isna(), "educ4"] = None                           # 1963 has no education item
+    niu = lambda s_: s_.where(s_ < 99999990)
+    wage, nf, fa = niu(d.INCWAGE), niu(d.INCBUS), niu(d.INCFARM)
+    # 1962 and 1963: income was not asked of every rotation group -> drop persons without an income record
+    d = d[wage.notna()].copy(); wage, nf, fa = wage[d.index], nf[d.index], fa[d.index]
+    d = d.reset_index(drop=True); wage = wage.reset_index(drop=True); nf = nf.reset_index(drop=True); fa = fa.reset_index(drop=True)
+    tcw = pd.Series(False, index=d.index); tcs = pd.Series(False, index=d.index)
+    for y in sorted(d.svy.unique()):
+        m = (d.svy == y).to_numpy(); w = d.w[m]
+        if y <= 1987:
+            for name, s_ in (("INCWAGE", wage), ("INCBUS", nf), ("INCFARM", fa)):
+                cap = s_[m].max()
+                if (s_[m] == cap).sum() >= 5:
+                    adj, fl = cap_adjust(s_[m], cap); s_[m] = adj
+                    (tcw if name == "INCWAGE" else tcs)[m] |= fl
+                    log_tc("CPS", y, name, cap, "1.5 x top-code", fl, w)
+                else:
+                    log_tc("CPS", y, name, cap, "maximum is not a mass point (<5 cases); no adjustment", s_[m] > np.inf, w)
+        elif y <= 1995:
+            # INCWAGE = longest-job earnings (when that job was wage/salary) + other wage income,
+            # each top-coded at 99,999: add 0.5 x 99,999 for each component at its cap
+            lj, ow = d.INCLONGJ[m].where(d.INCLONGJ[m] < 99999990, 0), d.OINCWAGE[m].where(d.OINCWAGE[m] < 99999990, 0)
+            lj_is_wage = np.isclose(wage[m], lj + ow) & (lj > 0)
+            ncap = ((lj >= 99999) & lj_is_wage).astype(int) + (ow >= 99999).astype(int)
+            wage[m] = wage[m] + 0.5 * 99999 * ncap; tcw[m] = ncap > 0
+            log_tc("CPS", y, "INCWAGE", 99999, "+0.5 x 99,999 per top-coded component (INCLONGJ, OINCWAGE)", ncap > 0, w)
+            for name, s_ in (("INCBUS", nf), ("INCFARM", fa)):
+                fl = (s_[m] >= 99999).fillna(False); s_[m] = np.where(fl, s_[m] + 0.5 * 99999, s_[m]); tcs[m] |= fl
+                log_tc("CPS", y, name, 99999, "total >= 99,999: one component assumed top-coded, +0.5 x 99,999", fl, w)
+        else:
+            TOPCODES.append(dict(source="CPS", survey_year=int(y), variable="INCWAGE/INCBUS/INCFARM",
+                                 topcode=np.nan, treatment="published replacement values (cell means 1996-2010; "
+                                 "rank-proximity swap 2011+) as delivered by IPUMS", n_cases_affected=np.nan,
+                                 share_of_persons_affected=np.nan))
+    d["wage"] = wage
+    d["se"] = nf.fillna(0) + fa.fillna(0)
+    d.loc[nf.isna() & fa.isna(), "se"] = np.nan
+    d["tcw"] = tcw; d["tcs"] = tcs; d["source"] = "CPS"
+    return d[["source", "svy", "t", "a", "cpi_p", "sex", "educ4", "nat", "inst", "w", "wage", "se", "tcw", "tcs"]]
+
+
 def add_cohort(d):
     d = d.copy()
     d["b"] = d.t - d.a
@@ -309,7 +364,9 @@ def final_basis(e, att):
 
 def main():
     usa_all = add_cohort(load_usa())
-    cps_all = add_cohort(load_cps())
+    # IPUMS CPS when the extract is present (default); CPS_ROUTE=public forces the key-free public files
+    use_ipums = (RAW / "ipums_cps/cps.parquet").exists() and os.environ.get("CPS_ROUTE", "ipums") != "public"
+    cps_all = add_cohort(load_cps_ipums() if use_ipums else load_cps())
     usa_all = usa_all[usa_all.a.between(16, 64)]; cps_all = cps_all[cps_all.a.between(16, 64)]
 
     att = attainment(usa_all)
@@ -333,9 +390,9 @@ def main():
     add((e.age < 30) & e.educ_group.isin(EDUCS), "educ_as_observed_at_age_not_final")
     add((e.source == "census") & (e.year_min >= 2001), "acs_rolling_12mo_reference")
     e["flag"] = f
-    e["source_detail"] = np.where(e.source == "CPS",
-        np.where(e.year_max <= 1978, "CPS ASEC, NBER raw files",
-                 np.where(e.year_min >= 2018, "CPS ASEC, Census public-use", "CPS ASEC, CEPR uniform extracts (Census public-use from 2019)")),
+    cps_label = ("CPS ASEC, IPUMS CPS" if use_ipums else
+                 "CPS ASEC, public files (NBER raw 1962-79; CEPR 1980-2018; Census 2019+)")
+    e["source_detail"] = np.where(e.source == "CPS", cps_label,
         np.where(e.year_min >= 2001, "ACS 1-year, IPUMS USA", "decennial census 1%, IPUMS USA"))
     # preferred source per cell: CPS where a CPS cell exists, else census
     key = ["cohort", "age", "sex", "educ_group"]

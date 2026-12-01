@@ -13,17 +13,22 @@ the sibship table, the census wage inputs, and what could not be obtained.
 
 | Source asked for | Status | What would unlock it |
 | --- | --- | --- |
-| IPUMS CPS (ASEC 1962-2025) | Account is registered for IPUMS USA only | Register the same account at cps.ipums.org; the extract definition is in `scripts/01_submit_ipums_extracts.py` (`cps`) |
+| IPUMS CPS (ASEC 1962-2026) | Obtained after the account was registered for CPS; now the CPS source for Task 1 | - |
 | IPUMS NHIS, IPUMS AHTUS | Same | Register at nhis.ipums.org / ahtusdata.org |
 | ICPSR 8299, 8908, 9035, 9034; OCG 1962/1973 | ICPSR login required | ICPSR account |
 | PSID | Login required | PSID account |
 | SSA Actuarial Study 120 Table 7 | ssa.gov refuses script clients | Download by hand |
 | BLS flat files | Refused without a contact address in the user agent | Not needed; FRED used |
 
-CPS was replaced with key-free public files: NBER raw March files (survey years 1962-1979,
-read from the scanned codebooks), CEPR uniform March extracts (1980-2018) and Census Bureau
-public-use ASEC files (2019-2026). NHIS was replaced with CDC's public NHIS and linked
-mortality files.
+Task 1 was first built on key-free public CPS files (NBER raw March files for 1962-1979,
+CEPR uniform extracts for 1980-2018, Census Bureau public-use files for 2019-2026) and then
+rerun on IPUMS CPS. The public route is kept as a fallback (`CPS_ROUTE=public`), and
+`cps_ipums_vs_public.csv` compares the two cell by cell: for all-education cells the median
+ratio of mean wages is 1.000 in every period, with a range of 0.99-1.01 from income year 1971
+on and 0.92-1.07 before, where the NBER files lack survey years 1963, 1965 and 1970.
+Education-group cells differ by more than 5% in 169 of 2,459 cases, mostly small cells and
+differences in how the two sources class 12th grade without a diploma. NHIS was replaced with
+CDC's public NHIS and linked mortality files.
 
 ## IPUMS USA extracts (exact definitions)
 
@@ -37,6 +42,7 @@ The API cannot case-select on BIRTHYR, so each selects on AGE and the cohort is 
 | `usa_acs_a` | us2001a ... us2012a | AGE 37-67 | as `usa_census` without INCBUS, INCFARM, SLWT |
 | `usa_acs_b` | us2013a ... us2024a | AGE 49-67 | same |
 | `usa_sibs` | us1930a, us1940a, us1950a, us1960a, us1970a | AGE 5-15 | YEAR PERWT GQ AGE BIRTHYR SEX BPL NSIBS MOMLOC POPLOC RELATE |
+| `cps` (IPUMS CPS) | cps1962_03s ... cps2026_03s | AGE 15-67 | YEAR ASECWT ASECFLAG HFLAG GQ AGE SEX BPL NATIVITY EDUC INCWAGE INCBUS INCFARM INCLONGJ OINCWAGE EMPSTAT CLASSWKR CLASSWLY WKSWORK1 WKSWORK2 |
 | `usa_wages` | us1940a, us1950a, us1960a, us1970a, us1980b | AGE 16-64 | PERWT SLWT GQ AGE SEX BPL EDUC OCC1950 IND1950 CLASSWKR EMPSTAT INCWAGE INCTOT FTOTINC WKSWORK1 WKSWORK2 HRSWORK1 HRSWORK2 UHRSWORK NCHILD |
 
 No BPL selection is applied in the extract; native-born (BPL < 100) is filtered locally so that
@@ -70,9 +76,8 @@ Judgment calls, with likely direction of bias:
    years before 1993 include the foreign-born (`share_nativity_unknown`, flag
    `cps_includes_foreign_born_pre1994`). `native_vs_all_census.csv` shows the native/all ratio
    of mean wages in the census is 0.99-1.03, rising with cohort. Direction: pre-1994 CPS cells
-   understate native-born earnings by 0-3%. From 1994 CEPR's "foreign born" flag is used
-   (2019+: born outside the 50 states/DC), which may class the Puerto Rico-born and those born
-   abroad to US parents as native.
+   understate native-born earnings by 0-3%. From 1994 native-born is BPL = 9900
+   (United States), which excludes the Puerto Rico-born and those born abroad to US parents.
 5. **Education groups.** Census/ACS: EDUCD 002-061 lt_hs (12th grade without diploma is lt_hs
    from 1990), 060 and 062-064 hs, 065-090 some college, 100+ BA. Before 1990 the census
    records years completed, so "hs" is 12 years completed and "BA" is 4+ years of college, and
@@ -93,11 +98,13 @@ Judgment calls, with likely direction of bias:
      (business 90,000, farm 54,000); these are replaced by 1.5 x top-code to follow the brief,
      which raises the top tail relative to the delivered medians.
    - Census 2000 and ACS: delivered state means are used as is; ACS cases cannot be flagged.
-   - CPS to 1988: 1.5 x the maximum recorded value where it is a mass point. CPS 1989-1995:
-     the public CEPR fields are sums of two components each capped at 99,999, which cannot be
-     separated, so any total of 99,999 or more gets +0.5 x 99,999. This over-adjusts totals
-     that reach 99,999 without a capped component and under-adjusts when both are capped. IPUMS
-     CPS carries the components and would remove this.
+   - CPS to survey year 1987: 1.5 x the maximum recorded value where it is a mass point
+     (50,000 for 1968-81; 75,000 for 1982-84; 99,999 for 1985-87; none in 1962-67, where the
+     maximum of 99,900 is a single case). CPS 1988-1995: wage income is the sum of longest-job
+     earnings and other wage income, each capped at 99,999; 0.5 x 99,999 is added for each
+     component at its cap (INCLONGJ, OINCWAGE). Business and farm income in those years are
+     also sums of capped components that cannot be separated, so a total of 99,999 or more
+     gets +0.5 x 99,999.
    - CPS 1996 on: published replacement values / rank-proximity swaps as delivered.
    - Direction overall: 1.5 x is low for a Pareto tail in the 1980s-90s, so top-group
      (ba_plus, ages 40-60) means are probably understated by a few percent before 1996, and
@@ -111,10 +118,9 @@ Judgment calls, with likely direction of bias:
    sample-line persons with SLWT, which is why 1950 cells are about a quarter the size.
 10. **Missing ages are blank.** No interpolation. Ages with no observation in any source:
     1920 cohort 16, 22-26, 32-36; 1930 cohort 16, 22-26; 1940 cohort 16; none for 1950 and 1960.
-    CPS survey years 1963, 1965 and 1970 are absent from the NBER archive, so some 1962-70
-    cells rest on fewer birth years (`partial_birth_window`).
+    The 1963 CPS has no education item, so its persons enter only the all-education rows.
 11. **Survey reporting.** Where both exist, the median CPS/census ratio of mean wages is 0.94
-    (1920 cohort), 0.93 (1930), 0.95 (1940), 0.99 (1950) and 1.00 (1960)
+    (1920 cohort), 0.93 (1930), 0.95 (1940), 0.98 (1950) and 1.01 (1960)
     (`cps_vs_census_levels.csv`). Survey earnings also miss some top incomes relative to tax
     records. Direction: levels are somewhat low.
 
@@ -130,10 +136,10 @@ are relied on.
 
 | Cohort | Sex | Mean wage 25-55 vs Guvenen et al., all persons | Same, per person with earnings |
 | --- | --- | --- | --- |
-| 1930 (their 1932 only; 2 ages missing) | men / women | -6.5% / -40.8% | -0.7% / +6.9% |
-| 1940 | men / women | -9.3% / -22.8% | -3.2% / +16.1% |
-| 1950 | men / women | -9.3% / -11.6% | -0.8% / +14.7% |
-| 1960 (their 1958 only) | men / women | -8.4% / -10.7% | +2.9% / +15.0% |
+| 1930 (their 1932 only; 2 ages missing) | men / women | -6.5% / -40.9% | -0.8% / +6.8% |
+| 1940 | men / women | -9.4% / -22.8% | -3.3% / +16.0% |
+| 1950 | men / women | -9.2% / -11.4% | -0.7% / +14.8% |
+| 1960 (their 1958 only) | men / women | -8.1% / -10.5% | +3.1% / +15.1% |
 
 The all-persons gap is expected: their sample keeps only people with at least 15 years of
 earnings above a threshold who survive to 55, and this file averages over everyone. Dividing
@@ -143,20 +149,17 @@ is outside their range.
 
 Lifetime totals by education relative to high-school graduates, 1950 cohort (this study, sum
 of means over ages 20-64, final-education basis) against Tamborini et al. (medians, column B
-includes zero earners): men lt_hs 0.61 vs 0.59, some college 1.19 vs 1.11, BA+ 1.94 vs 1.57;
-women lt_hs 0.48 vs 0.30, some college 1.33 vs 1.40, BA+ 2.10 vs 2.12. The larger male BA+
+includes zero earners): men lt_hs 0.62 vs 0.59, some college 1.19 vs 1.11, BA+ 1.93 vs 1.57;
+women lt_hs 0.49 vs 0.30, some college 1.32 vs 1.40, BA+ 2.09 vs 2.12. The larger male BA+
 ratio here is in the expected direction (means against medians, no regression controls).
 
-12. **CPS 1962-1979 (NBER raw files).** Column positions were read from scanned codebooks and
-    checked against printed control counts and income identities
-    (`cps_1962_1979_layouts.csv`, `cps_1962_1979_validation.csv`). Weights in 1966 and 1967
-    sum to 2.0x and 0.66x the population, unexplained by the codebooks; they are rescaled to
-    the interpolated 14+ population before pooling. In 1962 income was asked of six of eight
-    rotation groups and only those are used. For 1962-67 the highest wage value is 99,900 in
-    a single case a year, so no top-code adjustment is made; 1968-79 use 1.5 x 50,000. Losses
-    in 1962-67 carry an undeciphered trailing digit 5 and are used as recorded (affects the
-    unfloored self-employment mean only). Education exists in every year delivered.
-13. **Small cells.** 115 of 5,292 rows have under 100 observations (flag `n_lt_100`), almost
+12. **Early CPS years.** In 1962 and 1963 income was not asked of every rotation group;
+    persons without an income record are dropped rather than counted as zero. The 2014 file
+    holds two subsamples each weighted to the population (traditional and redesigned income
+    questions); both are used at half weight, which blends the two question designs for
+    income year 2013. The public-route layouts read from the NBER codebooks are documented in
+    `cps_1962_1979_layouts.csv` and `cps_1962_1979_validation.csv`.
+13. **Small cells.** 111 of 5,293 rows have under 100 observations (flag `n_lt_100`), almost
     all ba_plus or some_college at ages 16-21, where the observed-education group barely
     exists.
 
