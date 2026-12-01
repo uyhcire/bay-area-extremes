@@ -39,6 +39,51 @@ census,2021,INCWAGE/INCBUS00,,ACS: values above the state 99.5th percentile are 
 census,2022,INCWAGE/INCBUS00,,ACS: values above the state 99.5th percentile are delivered as state means; cases not flagged in the file,,
 census,2023,INCWAGE/INCBUS00,,ACS: values above the state 99.5th percentile are delivered as state means; cases not flagged in the file,,
 census,2024,INCWAGE/INCBUS00,,ACS: values above the state 99.5th percentile are delivered as state means; cases not flagged in the file,,
+CPS,1962,incwage,99900.0,maximum is not a mass point (<5 cases); no adjustment,0.0,0.0
+CPS,1962,incse_nonfarm,99900.0,maximum is not a mass point (<5 cases); no adjustment,0.0,0.0
+CPS,1962,incfarm,31000.0,maximum is not a mass point (<5 cases); no adjustment,0.0,0.0
+CPS,1964,incwage,99900.0,maximum is not a mass point (<5 cases); no adjustment,0.0,0.0
+CPS,1964,incse_nonfarm,80000.0,maximum is not a mass point (<5 cases); no adjustment,0.0,0.0
+CPS,1964,incfarm,30000.0,maximum is not a mass point (<5 cases); no adjustment,0.0,0.0
+CPS,1966,incwage,99900.0,maximum is not a mass point (<5 cases); no adjustment,0.0,0.0
+CPS,1966,incse_nonfarm,99900.0,1.5 x top-code,5.0,5.7047885666058665e-05
+CPS,1966,incfarm,35000.0,maximum is not a mass point (<5 cases); no adjustment,0.0,0.0
+CPS,1967,incwage,99900.0,maximum is not a mass point (<5 cases); no adjustment,0.0,0.0
+CPS,1967,incse_nonfarm,90000.0,maximum is not a mass point (<5 cases); no adjustment,0.0,0.0
+CPS,1967,incfarm,60300.0,maximum is not a mass point (<5 cases); no adjustment,0.0,0.0
+CPS,1968,incwage,50000.0,1.5 x top-code,37.0,0.000400273866915719
+CPS,1968,incse_nonfarm,50000.0,1.5 x top-code,12.0,0.00013210056983154852
+CPS,1968,incfarm,50000.0,maximum is not a mass point (<5 cases); no adjustment,0.0,0.0
+CPS,1969,incwage,50000.0,1.5 x top-code,31.0,0.00033623731021463493
+CPS,1969,incse_nonfarm,50000.0,1.5 x top-code,35.0,0.00039477077100501067
+CPS,1969,incfarm,43000.0,maximum is not a mass point (<5 cases); no adjustment,0.0,0.0
+CPS,1971,incwage,50000.0,1.5 x top-code,71.0,0.0007818369239906263
+CPS,1971,incse_nonfarm,50000.0,1.5 x top-code,44.0,0.00047855686994424624
+CPS,1971,incfarm,50000.0,maximum is not a mass point (<5 cases); no adjustment,0.0,0.0
+CPS,1972,incwage,50000.0,1.5 x top-code,69.0,0.0007682739878980142
+CPS,1972,incse_nonfarm,50000.0,1.5 x top-code,66.0,0.0007738644179894594
+CPS,1972,incfarm,41000.0,maximum is not a mass point (<5 cases); no adjustment,0.0,0.0
+CPS,1973,incwage,50000.0,1.5 x top-code,115.0,0.0013656672113394465
+CPS,1973,incse_nonfarm,50000.0,1.5 x top-code,65.0,0.0007685521765073376
+CPS,1973,incfarm,50000.0,maximum is not a mass point (<5 cases); no adjustment,0.0,0.0
+CPS,1974,incwage,50000.0,1.5 x top-code,120.0,0.0014449210558633116
+CPS,1974,incse_nonfarm,50000.0,1.5 x top-code,70.0,0.0008660863228998292
+CPS,1974,incfarm,50000.0,1.5 x top-code,15.0,0.00016943094517662664
+CPS,1975,incwage,50000.0,1.5 x top-code,148.0,0.0017768769702149973
+CPS,1975,incse_nonfarm,50000.0,1.5 x top-code,57.0,0.0006698820308350732
+CPS,1975,incfarm,50000.0,1.5 x top-code,15.0,0.0001909186569018604
+CPS,1976,incwage,50000.0,1.5 x top-code,203.0,0.002403002287719193
+CPS,1976,incse_nonfarm,50000.0,1.5 x top-code,92.0,0.001103897549774627
+CPS,1976,incfarm,50000.0,1.5 x top-code,10.0,0.00011676954136186155
+CPS,1977,incwage,50000.0,1.5 x top-code,294.0,0.003067758637855095
+CPS,1977,incse_nonfarm,50000.0,1.5 x top-code,138.0,0.0014650041118342665
+CPS,1977,incfarm,50000.0,1.5 x top-code,18.0,0.00015456672786841202
+CPS,1978,incwage,50000.0,1.5 x top-code,350.0,0.003767188088522621
+CPS,1978,incse_nonfarm,50000.0,1.5 x top-code,157.0,0.0017701786685682592
+CPS,1978,incfarm,50000.0,1.5 x top-code,5.0,5.530304799302304e-05
+CPS,1979,incwage,50000.0,1.5 x top-code,459.0,0.004983300781819327
+CPS,1979,incse_nonfarm,50000.0,1.5 x top-code,220.0,0.0023481865730182253
+CPS,1979,incfarm,50000.0,1.5 x top-code,18.0,0.00016122366709433214
 CPS,1980,incwage,50000.0,1.5 x top-code,760.0,0.00702887897148157
 CPS,1980,incse_nonfarm,50000.0,1.5 x top-code,237.0,0.002188053274935035
 CPS,1980,incfarm,50000.0,1.5 x top-code,28.0,0.00019379436877533973

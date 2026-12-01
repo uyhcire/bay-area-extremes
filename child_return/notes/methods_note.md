@@ -109,10 +109,12 @@ Judgment calls, with likely direction of bias:
 9. **1940 and 1950.** 1940 wage income excludes self-employment and is missing (not zero) for
    a small share, who are dropped from the wage mean. 1950 income and education come from
    sample-line persons with SLWT, which is why 1950 cells are about a quarter the size.
-10. **Missing ages are blank.** No interpolation. Remaining gaps after adding the 1962-79 CPS
-    files are listed in the summary table at the end of this note.
-11. **Survey reporting.** CPS means run about 6-9% below the 1980 and 1990 census for the 1920
-    and 1930 cohorts and within about 4% on average for later cohorts
+10. **Missing ages are blank.** No interpolation. Ages with no observation in any source:
+    1920 cohort 16, 22-26, 32-36; 1930 cohort 16, 22-26; 1940 cohort 16; none for 1950 and 1960.
+    CPS survey years 1963, 1965 and 1970 are absent from the NBER archive, so some 1962-70
+    cells rest on fewer birth years (`partial_birth_window`).
+11. **Survey reporting.** Where both exist, the median CPS/census ratio of mean wages is 0.94
+    (1920 cohort), 0.93 (1930), 0.95 (1940), 0.99 (1950) and 1.00 (1960)
     (`cps_vs_census_levels.csv`). Survey earnings also miss some top incomes relative to tax
     records. Direction: levels are somewhat low.
 
@@ -124,7 +126,39 @@ each birth window, against the mean of the preferred wage profile over ages 25-5
 `crosscheck_tamborini.csv`: Tamborini, Kim & Sakamoto Table 4 ratios to high-school graduates
 against sums over ages 20-64 on the final-education basis. The Tamborini figures were read
 through an automated page reader and should be checked against the article before the levels
-are relied on. Results are in the summary at the end of this note.
+are relied on.
+
+| Cohort | Sex | Mean wage 25-55 vs Guvenen et al., all persons | Same, per person with earnings |
+| --- | --- | --- | --- |
+| 1930 (their 1932 only; 2 ages missing) | men / women | -6.5% / -40.8% | -0.7% / +6.9% |
+| 1940 | men / women | -9.3% / -22.8% | -3.2% / +16.1% |
+| 1950 | men / women | -9.3% / -11.6% | -0.8% / +14.7% |
+| 1960 (their 1958 only) | men / women | -8.4% / -10.7% | +2.9% / +15.0% |
+
+The all-persons gap is expected: their sample keeps only people with at least 15 years of
+earnings above a threshold who survive to 55, and this file averages over everyone. Dividing
+by the share with earnings brings men to within about 3%; for women it overshoots because
+their attached-worker sample still includes part-year and low-earning years. The 1920 cohort
+is outside their range.
+
+Lifetime totals by education relative to high-school graduates, 1950 cohort (this study, sum
+of means over ages 20-64, final-education basis) against Tamborini et al. (medians, column B
+includes zero earners): men lt_hs 0.61 vs 0.59, some college 1.19 vs 1.11, BA+ 1.94 vs 1.57;
+women lt_hs 0.48 vs 0.30, some college 1.33 vs 1.40, BA+ 2.10 vs 2.12. The larger male BA+
+ratio here is in the expected direction (means against medians, no regression controls).
+
+12. **CPS 1962-1979 (NBER raw files).** Column positions were read from scanned codebooks and
+    checked against printed control counts and income identities
+    (`cps_1962_1979_layouts.csv`, `cps_1962_1979_validation.csv`). Weights in 1966 and 1967
+    sum to 2.0x and 0.66x the population, unexplained by the codebooks; they are rescaled to
+    the interpolated 14+ population before pooling. In 1962 income was asked of six of eight
+    rotation groups and only those are used. For 1962-67 the highest wage value is 99,900 in
+    a single case a year, so no top-code adjustment is made; 1968-79 use 1.5 x 50,000. Losses
+    in 1962-67 carry an undeciphered trailing digit 5 and are used as recorded (affects the
+    unfloored self-employment mean only). Education exists in every year delivered.
+13. **Small cells.** 115 of 5,292 rows have under 100 observations (flag `n_lt_100`), almost
+    all ba_plus or some_college at ages 16-21, where the observed-education group barely
+    exists.
 
 ## Task 2: attainment (`attainment_by_cohort.csv`)
 

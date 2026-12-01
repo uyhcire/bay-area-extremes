@@ -133,6 +133,13 @@ def load_cps():
     f = RAW / "cps_public/cps_asec_1962_1979.parquet"
     if f.exists():
         d = pd.read_parquet(f)
+        # 1962: income was asked of 6 of 8 rotation groups only -> keep the income sample
+        d = d[~((d.year == 1962) & (d.income_sample == 0))].copy()
+        # 1966 and 1967 weights sum to 271.6M and 90.3M (unexplained in the codebooks); rescale to the
+        # 14+ population interpolated between 1964 (131.8M) and 1968 (140.1M) so pooled cells are not distorted
+        for y, target in ((1966, 135.95e6), (1967, 138.0e6)):
+            m = d.year == y
+            d.loc[m, "wgt"] = d.loc[m, "wgt"] * target / d.loc[m & (d.wgt > 0), "wgt"].sum()
         ey = d.educ_years
         d["educ4"] = np.select([ey < 12, ey == 12, ey <= 15, ey >= 16], EDUCS, default=None)
         d.loc[ey.isna(), "educ4"] = None
