@@ -105,7 +105,8 @@ marginal, shown beside the census attainment share at 45-54.
   mixed with the Task 2 matrix, times the within-education adjustment.
 - **Within-education adjustment:** NLSY79 earnings of a parental group relative to everyone
   with the same own education and sex, ages 25-55. For thirds it runs about 0.82-0.97 for the
-  bottom third and 1.03-1.13 for the top third in cells with adequate samples. It is carried
+  bottom third and 0.99-1.13 for the top third, apart from one small cell (women without
+  high school, top third) at 1.67. It is carried
   unchanged to the 1920-1950 cohorts, which is an assumption. It is reported separately, and
   `fallback_mix_*` gives the profile with it switched off.
 - **Calibration.** `calibration_ratio_before_rescaling` is the census-share-weighted sum over
