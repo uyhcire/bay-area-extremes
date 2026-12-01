@@ -1,0 +1,10 @@
+# Per-child expenditure relative to a child in a two-child married-couple family. crc2015 p.16-17 text: "married-couple households with one
+# child spend an average of 27 percent more on the single child, and those with three or more children spend an average of 24 percent less on each child."
+# crc2007: "multiply ... by 1.24" (one child); "husband-wife households ... with three or more children spend an average of 23 percent less on each child".
+report,children_in_family,per_child_factor
+crc2015,1,1.27
+crc2015,2,1.00
+crc2015,3plus,0.76
+crc2007,1,1.24
+crc2007,2,1.00
+crc2007,3plus,0.77

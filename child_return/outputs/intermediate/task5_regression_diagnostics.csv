@@ -1,0 +1,12 @@
+survey,item,result
+1917-19,model A: share = cityFE + b*ln(total) + g*ln(persons),b=-0.1566 (se 0.0055)  g=0.1352 (se 0.0111)  cells=408 families=8691
+1917-19,model B: share = cityFE + b*ln(total) + c1*persons + c2*EAM,b=-0.1666 (se 0.0056)  c1=0.0122 (se 0.0032)  c2=0.0197 (se 0.0039)
+1917-19,model C: share = cityFE + b*ln(total) + c*persons,b=-0.1548 (se 0.0053)  c=0.0250 (se 0.0020)
+1917-19,"in-sample marginal cost of one more person at the sample mean (no extrapolation), model C",equivalence ratio 1.175; = 17.5% of mean family expenditure = $251.21 nominal
+1935-36,"share = a + b*ln(total) + d_II + d_III + d_VI (type x income cell means, Chicago; weights = eligible-family population counts, Table 1A)","b=-0.1005 (se 0.0066) d_II=0.0328 (0.0056) d_III=0.0616 (0.0064) d_VI=0.0788 (0.0086) cells=47; families reporting by type {'I': 411, 'II': 392, 'III': 375, 'VI': 298}; per-cell n range 8-51"
+1960-61 Pennock North Central,transcription checks,component column sums match printed 18-yr totals: True; sum printed rows=18435 vs printed total=18435; max |printed row - component sum|=26
+1960-61 Pennock South,transcription checks,component column sums match printed 18-yr totals: True; sum printed rows=17373 vs printed total=17373; max |printed row - component sum|=1
+1960-61 Pennock Northeast,transcription checks,component column sums match printed 18-yr totals: True; sum printed rows=15936 vs printed total=15936; max |printed row - component sum|=0
+1960-61 Pennock West,transcription checks,component column sums match printed 18-yr totals: True; sum printed rows=19097 vs printed total=19097; max |printed row - component sum|=1
+1972-73,transcription check,all 9 columns of Table 10 and 7 columns of Table 2: 13 component rows add to printed total within $0.06
+1972-73,"share = a + b*ln(total) + g*ln(family size); pooled cells of Tables 1 (12 income classes), 2 (6 sizes), 10 (7 types), weights = universe counts",b=-0.0711 (se 0.0079) g=0.0626 (se 0.0061) cells=25

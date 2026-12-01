@@ -1,0 +1,24 @@
+# Transcribed by eye this session from a 300-dpi render of the scanned page (no text layer):
+# U.S. Bureau of the Census, Historical Statistics of the United States Colonial Times to 1970 Part 1 Chapter H p.381
+# Series H 648-663 "Income of Males 25 Years Old and Over by Years of School Completed: 1939 to 1970" - ANNUAL MEAN INCOME columns H 656-661 (current dollars)
+# URL: https://www2.census.gov/library/publications/1975/compendia/hist_stats_colonial-1970/hist_stats_colonial-1970p1-chH.pdf (PDF page 50)
+# basis: ungrouped = means from actual reported amounts (1967-70); grouped = means estimated from income class intervals
+# 1946 = total money earnings (footnote 3). 1939 = wage/salary income only; native white and Negro males 25-64 with $1+ wages and <$50 other income (footnote 4);
+# 1939 prints ONE figure (1036) for all elementary schooling - it is repeated here for elem_lt8 and elem_8.
+# coll_4plus is column H 661 ("4 years or more - Total").
+year,basis,elem_lt8,elem_8,hs_1to3,hs_4,coll_1to3,coll_4plus
+1970,ungrouped,4434,6035,7629,9185,10891,14434
+1969,ungrouped,4242,5809,7279,8827,10387,14079
+1968,ungrouped,3981,5467,6769,8148,9397,12938
+1967,ungrouped,3540,5002,6258,7515,8713,11753
+1968,grouped,4093,5624,6983,8430,9692,12888
+1967,grouped,3648,5195,6476,7821,9105,12295
+1966,grouped,3520,4867,6294,7494,8783,11739
+1964,grouped,3298,4520,5653,6738,7907,10284
+1963,grouped,3078,4410,5348,6557,7633,9811
+1961,grouped,2998,4206,5161,5946,7348,9817
+1958,grouped,2530,3677,4452,5257,6272,8643
+1956,grouped,2574,3631,4367,5183,5997,7877
+1949,grouped,2062,2829,3226,3784,4423,6179
+1946,grouped,1738,2327,2449,2939,3654,4527
+1939,grouped,1036,1036,1379,1661,1931,2607

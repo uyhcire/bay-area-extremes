@@ -1,0 +1,9 @@
+sex,educ_group,col_A_net_50yr_2009usd,col_B_net_50yr_2009usd,source
+M,lt_hs,1178000,795000,"Tamborini, Kim & Sakamoto (2015) Demography 52(4) Table 4, via PMC4534330; read through an automated page reader - verify against the article before relying on levels"
+M,hs,1535000,1359000,same
+M,some_college,1696000,1508000,same
+M,ba_plus,2375000,2134000,same (BA and graduate combined row)
+F,lt_hs,586000,186000,same
+F,hs,871000,614000,same
+F,some_college,1036000,858000,same
+F,ba_plus,1458000,1303000,same (BA and graduate combined row)

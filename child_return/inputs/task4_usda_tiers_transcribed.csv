@@ -1,0 +1,11 @@
+# USDA "Expenditures on Children by Families" income-tier estimates, transcribed this session from the fetched PDFs (text layer).
+# total_expense_0_17 = "Total" row of Table 1 (married-couple/husband-wife, overall U.S., younger child in two-child family), sum over ages 0-17 in report-year dollars.
+# crc2015: https://www.fns.usda.gov/sites/default/files/crc2015_March2017.pdf  Table 1 (p.24 of PDF); Lino, Kuczynski, Rodriguez, Schap 2017, Misc. Pub. 1528-2015; CEX 2011-15
+# crc2007: https://ageconsearch.umn.edu/record/45852/files/crc2007.pdf       Table 1; Lino 2008, Misc. Pub. 1528-2007; CEX 1990-92 updated to 2007 dollars
+report,tier,income_lower_bound,income_upper_bound,income_tier_mean,total_expense_0_17
+crc2015,lower,,59200,36300,174690
+crc2015,middle,59200,107400,81700,233610
+crc2015,upper,107400,,185400,372210
+crc2007,lower,,45800,28600,148320
+crc2007,middle,45800,77100,61000,204060
+crc2007,upper,77100,,115400,298680

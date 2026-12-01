@@ -1,0 +1,17 @@
+source_id,period,population,sex,age_range,educ_years,ratio_actual_to_expected_x100,source
+nlms_1979_85,1979-1985,white,male,25-64,0-4,119,"Preston & Taubman 1994, 'Socioeconomic Differences in Adult Mortality and Health Status', in Demography of Aging (NRC), Table 8-2 p.286 (derived from Rogot et al. 1992a Table 6); page scan https://nap.nationalacademies.org/books/4553/gif/286.gif (chapter: https://www.nationalacademies.org/read/4553/chapter/9)"
+nlms_1979_85,1979-1985,white,male,25-64,5-7,134,same
+nlms_1979_85,1979-1985,white,male,25-64,8,121,same
+nlms_1979_85,1979-1985,white,male,25-64,9-11,124,same
+nlms_1979_85,1979-1985,white,male,25-64,12,98,same
+nlms_1979_85,1979-1985,white,male,25-64,13-15,92,same
+nlms_1979_85,1979-1985,white,male,25-64,16,70,same
+nlms_1979_85,1979-1985,white,male,25-64,17+,58,same
+nlms_1979_85,1979-1985,white,female,25-64,0-4,143,same
+nlms_1979_85,1979-1985,white,female,25-64,5-7,127,same
+nlms_1979_85,1979-1985,white,female,25-64,8,120,same
+nlms_1979_85,1979-1985,white,female,25-64,9-11,109,same
+nlms_1979_85,1979-1985,white,female,25-64,12,94,same
+nlms_1979_85,1979-1985,white,female,25-64,13-15,94,same
+nlms_1979_85,1979-1985,white,female,25-64,16,78,same
+nlms_1979_85,1979-1985,white,female,25-64,17+,83,same

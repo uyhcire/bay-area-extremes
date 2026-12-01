@@ -1,0 +1,120 @@
+source,survey_year,variable,topcode,treatment,n_cases_affected,share_of_persons_affected
+census,1940,INCWAGE,5001.0,1.5 x top-code,5.0,3.8956060464778954e-05
+census,1950,INCWAGE,10000.0,1.5 x top-code,50.0,0.0007156966591279952
+census,1950,INCBUSFM,10000.0,1.5 x top-code,74.0,0.0010592310555094329
+census,1960,INCWAGE,25000.0,1.5 x top-code,279.0,0.0007818136473792961
+census,1960,INCBUSFM,25000.0,1.5 x top-code,305.0,0.0008543626244766808
+census,1970,INCWAGE,50000.0,1.5 x top-code,468.0,0.0008753701150887248
+census,1970,INCBUS,50000.0,1.5 x top-code,300.0,0.000561134689159439
+census,1970,INCFARM,50000.0,1.5 x top-code,5.0,9.352244819323983e-06
+census,1980,INCWAGE,75000.0,1.5 x top-code,2082.0,0.0027521189465279945
+census,1980,INCBUS,75000.0,1.5 x top-code,605.0,0.0007997271674589033
+census,1980,INCFARM,75000.0,1.5 x top-code,44.0,5.816197581519297e-05
+census,1990,INCWAGE,140000.0,1.5 x top-code (replaces IPUMS state medians),3237.0,0.005151349903679007
+census,1990,INCBUS,90000.0,1.5 x top-code (replaces IPUMS state medians),1802.0,0.0027606609470039165
+census,1990,INCFARM,54000.0,1.5 x top-code (replaces IPUMS state medians),315.0,0.00042037808278884284
+census,2000,INCWAGE,175000.0,published replacement (state mean) as delivered,5745.0,0.011196445938880216
+census,2000,INCBUS00,126000.0,published replacement (state mean) as delivered,1726.0,0.0031823790077044264
+census,2001,INCWAGE/INCBUS00,,ACS: values above the state 99.5th percentile are delivered as state means; cases not flagged in the file,,
+census,2002,INCWAGE/INCBUS00,,ACS: values above the state 99.5th percentile are delivered as state means; cases not flagged in the file,,
+census,2003,INCWAGE/INCBUS00,,ACS: values above the state 99.5th percentile are delivered as state means; cases not flagged in the file,,
+census,2004,INCWAGE/INCBUS00,,ACS: values above the state 99.5th percentile are delivered as state means; cases not flagged in the file,,
+census,2005,INCWAGE/INCBUS00,,ACS: values above the state 99.5th percentile are delivered as state means; cases not flagged in the file,,
+census,2006,INCWAGE/INCBUS00,,ACS: values above the state 99.5th percentile are delivered as state means; cases not flagged in the file,,
+census,2007,INCWAGE/INCBUS00,,ACS: values above the state 99.5th percentile are delivered as state means; cases not flagged in the file,,
+census,2008,INCWAGE/INCBUS00,,ACS: values above the state 99.5th percentile are delivered as state means; cases not flagged in the file,,
+census,2009,INCWAGE/INCBUS00,,ACS: values above the state 99.5th percentile are delivered as state means; cases not flagged in the file,,
+census,2010,INCWAGE/INCBUS00,,ACS: values above the state 99.5th percentile are delivered as state means; cases not flagged in the file,,
+census,2011,INCWAGE/INCBUS00,,ACS: values above the state 99.5th percentile are delivered as state means; cases not flagged in the file,,
+census,2012,INCWAGE/INCBUS00,,ACS: values above the state 99.5th percentile are delivered as state means; cases not flagged in the file,,
+census,2013,INCWAGE/INCBUS00,,ACS: values above the state 99.5th percentile are delivered as state means; cases not flagged in the file,,
+census,2014,INCWAGE/INCBUS00,,ACS: values above the state 99.5th percentile are delivered as state means; cases not flagged in the file,,
+census,2015,INCWAGE/INCBUS00,,ACS: values above the state 99.5th percentile are delivered as state means; cases not flagged in the file,,
+census,2016,INCWAGE/INCBUS00,,ACS: values above the state 99.5th percentile are delivered as state means; cases not flagged in the file,,
+census,2017,INCWAGE/INCBUS00,,ACS: values above the state 99.5th percentile are delivered as state means; cases not flagged in the file,,
+census,2018,INCWAGE/INCBUS00,,ACS: values above the state 99.5th percentile are delivered as state means; cases not flagged in the file,,
+census,2019,INCWAGE/INCBUS00,,ACS: values above the state 99.5th percentile are delivered as state means; cases not flagged in the file,,
+census,2020,INCWAGE/INCBUS00,,ACS: values above the state 99.5th percentile are delivered as state means; cases not flagged in the file,,
+census,2021,INCWAGE/INCBUS00,,ACS: values above the state 99.5th percentile are delivered as state means; cases not flagged in the file,,
+census,2022,INCWAGE/INCBUS00,,ACS: values above the state 99.5th percentile are delivered as state means; cases not flagged in the file,,
+census,2023,INCWAGE/INCBUS00,,ACS: values above the state 99.5th percentile are delivered as state means; cases not flagged in the file,,
+census,2024,INCWAGE/INCBUS00,,ACS: values above the state 99.5th percentile are delivered as state means; cases not flagged in the file,,
+CPS,1980,incwage,50000.0,1.5 x top-code,760.0,0.00702887897148157
+CPS,1980,incse_nonfarm,50000.0,1.5 x top-code,237.0,0.002188053274935035
+CPS,1980,incfarm,50000.0,1.5 x top-code,28.0,0.00019379436877533973
+CPS,1981,incwage,50000.0,1.5 x top-code,986.0,0.008818229383633143
+CPS,1981,incse_nonfarm,50000.0,1.5 x top-code,228.0,0.0019968942103171464
+CPS,1981,incfarm,50000.0,1.5 x top-code,36.0,0.00020421150119516522
+CPS,1982,incwage,75000.0,1.5 x top-code,313.0,0.0034546161194327846
+CPS,1982,incse_nonfarm,75000.0,1.5 x top-code,85.0,0.0008493853924755642
+CPS,1982,incfarm,75000.0,1.5 x top-code,8.0,3.315397067767884e-05
+CPS,1983,incwage,75000.0,1.5 x top-code,431.0,0.004556983549408667
+CPS,1983,incse_nonfarm,75000.0,1.5 x top-code,107.0,0.0011032775850345845
+CPS,1983,incfarm,75000.0,1.5 x top-code,7.0,2.8571323505732763e-05
+CPS,1984,incwage,75000.0,1.5 x top-code,450.0,0.004845076265382233
+CPS,1984,incse_nonfarm,75000.0,1.5 x top-code,138.0,0.0013254698279918026
+CPS,1984,incfarm,75000.0,1.5 x top-code,12.0,9.602488587433641e-05
+CPS,1985,incwage,99999.0,1.5 x top-code,250.0,0.0025940505398135854
+CPS,1985,incse_nonfarm,99999.0,1.5 x top-code,84.0,0.0008289050429043585
+CPS,1985,incfarm,99999.0,maximum is not a mass point (<5 cases); no adjustment,0.0,0.0
+CPS,1986,incwage,99999.0,1.5 x top-code,308.0,0.0032663441817605775
+CPS,1986,incse_nonfarm,99999.0,1.5 x top-code,75.0,0.0007644558954954873
+CPS,1986,incfarm,75000.0,maximum is not a mass point (<5 cases); no adjustment,0.0,0.0
+CPS,1987,incwage,99999.0,1.5 x top-code,405.0,0.0042808837775535
+CPS,1987,incse_nonfarm,99999.0,1.5 x top-code,97.0,0.000891674595917878
+CPS,1987,incfarm,99999.0,1.5 x top-code,6.0,6.89081160741671e-05
+CPS,1988,incwage,99999.0,1.5 x top-code,464.0,0.004827496100604033
+CPS,1988,incse_nonfarm,99999.0,1.5 x top-code,76.0,0.0008128526214898422
+CPS,1988,incfarm,99999.0,maximum is not a mass point (<5 cases); no adjustment,0.0,0.0
+CPS,1989,incwage,99999.0,"total >= 99,999: one component assumed top-coded, +0.5 x 99,999",495.0,0.005932890742532458
+CPS,1989,incse_nonfarm,99999.0,"total >= 99,999: one component assumed top-coded, +0.5 x 99,999",124.0,0.0013971179905174621
+CPS,1989,incfarm,99999.0,"total >= 99,999: one component assumed top-coded, +0.5 x 99,999",8.0,8.061202144188593e-05
+CPS,1990,incwage,99999.0,"total >= 99,999: one component assumed top-coded, +0.5 x 99,999",699.0,0.007217721219368408
+CPS,1990,incse_nonfarm,99999.0,"total >= 99,999: one component assumed top-coded, +0.5 x 99,999",198.0,0.0018969739213835343
+CPS,1990,incfarm,99999.0,"total >= 99,999: one component assumed top-coded, +0.5 x 99,999",9.0,7.1361508671239e-05
+CPS,1991,incwage,99999.0,"total >= 99,999: one component assumed top-coded, +0.5 x 99,999",695.0,0.0072665194105704855
+CPS,1991,incse_nonfarm,99999.0,"total >= 99,999: one component assumed top-coded, +0.5 x 99,999",177.0,0.0016586538353355422
+CPS,1991,incfarm,99999.0,"total >= 99,999: one component assumed top-coded, +0.5 x 99,999",9.0,7.529514793286893e-05
+CPS,1992,incwage,99999.0,"total >= 99,999: one component assumed top-coded, +0.5 x 99,999",713.0,0.00752963538469434
+CPS,1992,incse_nonfarm,99999.0,"total >= 99,999: one component assumed top-coded, +0.5 x 99,999",151.0,0.0016330515297915224
+CPS,1992,incfarm,99999.0,"total >= 99,999: one component assumed top-coded, +0.5 x 99,999",7.0,6.1010526607268954e-05
+CPS,1993,incwage,99999.0,"total >= 99,999: one component assumed top-coded, +0.5 x 99,999",830.0,0.008914764723151409
+CPS,1993,incse_nonfarm,99999.0,"total >= 99,999: one component assumed top-coded, +0.5 x 99,999",140.0,0.0016048949294256553
+CPS,1993,incfarm,99999.0,"total >= 99,999: one component assumed top-coded, +0.5 x 99,999",4.0,1.8953540173680247e-05
+CPS,1994,incwage,99999.0,"total >= 99,999: one component assumed top-coded, +0.5 x 99,999",1013.0,0.010987892841124799
+CPS,1994,incse_nonfarm,99999.0,"total >= 99,999: one component assumed top-coded, +0.5 x 99,999",186.0,0.0020512619729329616
+CPS,1994,incfarm,99999.0,"total >= 99,999: one component assumed top-coded, +0.5 x 99,999",3.0,2.0770921220850196e-05
+CPS,1995,incwage,99999.0,"total >= 99,999: one component assumed top-coded, +0.5 x 99,999",1235.0,0.013095215963946038
+CPS,1995,incse_nonfarm,99999.0,"total >= 99,999: one component assumed top-coded, +0.5 x 99,999",186.0,0.00189006567701042
+CPS,1995,incfarm,99999.0,"total >= 99,999: one component assumed top-coded, +0.5 x 99,999",8.0,4.653077618920945e-05
+CPS,1996,incwage/incse_nonfarm/incfarm,,published replacement values (cell means 1996-2010; rank-proximity swap 2011+) as delivered,,
+CPS,1997,incwage/incse_nonfarm/incfarm,,published replacement values (cell means 1996-2010; rank-proximity swap 2011+) as delivered,,
+CPS,1998,incwage/incse_nonfarm/incfarm,,published replacement values (cell means 1996-2010; rank-proximity swap 2011+) as delivered,,
+CPS,1999,incwage/incse_nonfarm/incfarm,,published replacement values (cell means 1996-2010; rank-proximity swap 2011+) as delivered,,
+CPS,2000,incwage/incse_nonfarm/incfarm,,published replacement values (cell means 1996-2010; rank-proximity swap 2011+) as delivered,,
+CPS,2001,incwage/incse_nonfarm/incfarm,,published replacement values (cell means 1996-2010; rank-proximity swap 2011+) as delivered,,
+CPS,2002,incwage/incse_nonfarm/incfarm,,published replacement values (cell means 1996-2010; rank-proximity swap 2011+) as delivered,,
+CPS,2003,incwage/incse_nonfarm/incfarm,,published replacement values (cell means 1996-2010; rank-proximity swap 2011+) as delivered,,
+CPS,2004,incwage/incse_nonfarm/incfarm,,published replacement values (cell means 1996-2010; rank-proximity swap 2011+) as delivered,,
+CPS,2005,incwage/incse_nonfarm/incfarm,,published replacement values (cell means 1996-2010; rank-proximity swap 2011+) as delivered,,
+CPS,2006,incwage/incse_nonfarm/incfarm,,published replacement values (cell means 1996-2010; rank-proximity swap 2011+) as delivered,,
+CPS,2007,incwage/incse_nonfarm/incfarm,,published replacement values (cell means 1996-2010; rank-proximity swap 2011+) as delivered,,
+CPS,2008,incwage/incse_nonfarm/incfarm,,published replacement values (cell means 1996-2010; rank-proximity swap 2011+) as delivered,,
+CPS,2009,incwage/incse_nonfarm/incfarm,,published replacement values (cell means 1996-2010; rank-proximity swap 2011+) as delivered,,
+CPS,2010,incwage/incse_nonfarm/incfarm,,published replacement values (cell means 1996-2010; rank-proximity swap 2011+) as delivered,,
+CPS,2011,incwage/incse_nonfarm/incfarm,,published replacement values (cell means 1996-2010; rank-proximity swap 2011+) as delivered,,
+CPS,2012,incwage/incse_nonfarm/incfarm,,published replacement values (cell means 1996-2010; rank-proximity swap 2011+) as delivered,,
+CPS,2013,incwage/incse_nonfarm/incfarm,,published replacement values (cell means 1996-2010; rank-proximity swap 2011+) as delivered,,
+CPS,2014,incwage/incse_nonfarm/incfarm,,published replacement values (cell means 1996-2010; rank-proximity swap 2011+) as delivered,,
+CPS,2015,incwage/incse_nonfarm/incfarm,,published replacement values (cell means 1996-2010; rank-proximity swap 2011+) as delivered,,
+CPS,2016,incwage/incse_nonfarm/incfarm,,published replacement values (cell means 1996-2010; rank-proximity swap 2011+) as delivered,,
+CPS,2017,incwage/incse_nonfarm/incfarm,,published replacement values (cell means 1996-2010; rank-proximity swap 2011+) as delivered,,
+CPS,2018,incwage/incse_nonfarm/incfarm,,published replacement values (cell means 1996-2010; rank-proximity swap 2011+) as delivered,,
+CPS,2019,incwage/incse_nonfarm/incfarm,,published replacement values (cell means 1996-2010; rank-proximity swap 2011+) as delivered,,
+CPS,2020,incwage/incse_nonfarm/incfarm,,published replacement values (cell means 1996-2010; rank-proximity swap 2011+) as delivered,,
+CPS,2021,incwage/incse_nonfarm/incfarm,,published replacement values (cell means 1996-2010; rank-proximity swap 2011+) as delivered,,
+CPS,2022,incwage/incse_nonfarm/incfarm,,published replacement values (cell means 1996-2010; rank-proximity swap 2011+) as delivered,,
+CPS,2023,incwage/incse_nonfarm/incfarm,,published replacement values (cell means 1996-2010; rank-proximity swap 2011+) as delivered,,
+CPS,2024,incwage/incse_nonfarm/incfarm,,published replacement values (cell means 1996-2010; rank-proximity swap 2011+) as delivered,,
+CPS,2025,incwage/incse_nonfarm/incfarm,,published replacement values (cell means 1996-2010; rank-proximity swap 2011+) as delivered,,
+CPS,2026,incwage/incse_nonfarm/incfarm,,published replacement values (cell means 1996-2010; rank-proximity swap 2011+) as delivered,,

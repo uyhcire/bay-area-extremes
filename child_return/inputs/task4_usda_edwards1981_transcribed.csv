@@ -1,0 +1,14 @@
+# Edwards, C.S. 1981. USDA Estimates of the Cost of Raising a Child: A Guide to Their Use and Interpretation. USDA Misc. Pub. 1411.
+# URL: https://ageconsearch.umn.edu/record/327292/files/mp1411.pdf
+# Estimates are from the 1960-61 Consumer Expenditure Survey, at FOOD-PLAN COST LEVELS (economy/low/moderate), not income tiers; June 1980 prices.
+# total_cost_min/max: text p.2 (PDF p.8) "total cost of raising an urban child (table 8) from birth to age 18 ... ranges from about $33,100 to $37,900 at the economy level,
+#   $43,400 to $52,200 at the low level, and $69,200 to $76,700 at the moderate level depending on the region".
+# income bands: Table 1 "Food plans by size and income of family, summer 1980" (PDF p.17, read from page image): income-before-tax band in which a family of the given size is
+#   assigned exactly that cost level. 5 persons: "Low cost" = $15,000-$20,000; "Moderate cost" = $30,000-$40,000.
+#   4 persons: "Low cost" = $10,000-$15,000; no band is exactly "Moderate cost" ($20,000-$30,000 = "Low or moderate cost"; $30,000-$40,000 = "Moderate cost or liberal"),
+#   so the 4-person moderate point is taken as the shared boundary $30,000 (income_lo = income_hi = 30000).
+cost_level,family_size,income_lo,income_hi,total_cost_min,total_cost_max
+low,5,15000,20000,43400,52200
+moderate,5,30000,40000,69200,76700
+low,4,10000,15000,43400,52200
+moderate,4,30000,30000,69200,76700
