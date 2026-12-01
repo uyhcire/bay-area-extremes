@@ -10,6 +10,8 @@ valid_skip, non_interview, notes (text after NOTE:/COMMENT:), and the raw
 frequency/category lines. Text parsing only -- nothing in the download is run.
 """
 import csv, re, sys
+import os
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))  # our own scripts dir (needed under python3 -I)
 from nls_codebook_index import blocks, HEAD
 
 NUM = r'(-?\d+(?:\.\d+)?)'
@@ -44,8 +46,9 @@ def parse(b):
             mode = 'end'; continue
         if s.startswith(('Refusal(', "Don't Know(", 'Invalid Skip(', 'TOTAL ==', 'Min:', 'Earliest', 'Latest')):
             mode = 'post'; continue
-        if re.match(r'^\d+\s+-?\d', s) and mode in ('q', 'univ', 'cats'):
-            mode = 'cats'; cats.append(re.sub(r'\s+', ' ', s)); continue
+        if re.match(r'^\d+\s+-?\d', s) and mode in ('q', 'univ', 'cats', 'note'):
+            # frequency / category line (count, then code or range)
+            cats.append(re.sub(r'\s+', ' ', s)); continue
         if mode == 'q' and s and not s.startswith('ORIGINAL QUESTION NAME'):
             q.append(s)
         elif mode == 'univ' and s:

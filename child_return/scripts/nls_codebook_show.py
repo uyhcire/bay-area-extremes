@@ -5,6 +5,8 @@ Usage: python3 -I nls_codebook_show.py <codebook.cdb> REFNUM [REFNUM ...]
 (REFNUM as in the codebook, e.g. R01554.00). Text parsing only.
 """
 import sys
+import os
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))  # our own scripts dir (needed under python3 -I)
 from nls_codebook_index import blocks, HEAD  # same directory (our own code)
 
 def main(cdb, refs):

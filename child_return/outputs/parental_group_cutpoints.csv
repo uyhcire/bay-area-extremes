@@ -1,0 +1,13 @@
+cohort,census,primary,cut,cut_at_years_completed,share_of_tie_to_bottom_third,share_of_tie_to_middle_third,share_of_tie_to_top_third,share_of_children_at_tie_value,tie_rule
+1920,"1940 census, ages 18-22",1,bottom/middle,7.0,0.5743,0.4257,0.0,0.0749,children at the cut value are split between the two groups in the proportion needed for exact thirds (fractional weights)
+1920,"1940 census, ages 18-22",1,middle/top,9.0,0.0,0.0565,0.9435,0.0573,children at the cut value are split between the two groups in the proportion needed for exact thirds (fractional weights)
+1930,"1940 census, ages 8-12",1,bottom/middle,8.0,0.1055,0.8945,0.0,0.2626,children at the cut value are split between the two groups in the proportion needed for exact thirds (fractional weights)
+1930,"1940 census, ages 8-12",1,middle/top,10.0,0.0,0.2984,0.7016,0.0808,children at the cut value are split between the two groups in the proportion needed for exact thirds (fractional weights)
+1940,"1950 census, ages 8-12",1,bottom/middle,8.0,0.2095,0.7905,0.0,0.1991,children at the cut value are split between the two groups in the proportion needed for exact thirds (fractional weights)
+1940,"1950 census, ages 8-12",1,middle/top,11.0,0.0,0.3842,0.6158,0.0545,children at the cut value are split between the two groups in the proportion needed for exact thirds (fractional weights)
+1940,"1960 census, ages 18-22",0,bottom/middle,8.0,0.7817,0.2183,0.0,0.181,children at the cut value are split between the two groups in the proportion needed for exact thirds (fractional weights)
+1940,"1960 census, ages 18-22",0,middle/top,12.0,0.0,0.2307,0.7693,0.2496,children at the cut value are split between the two groups in the proportion needed for exact thirds (fractional weights)
+1950,"1960 census, ages 8-12",1,bottom/middle,10.0,0.7985,0.2015,0.0,0.0834,children at the cut value are split between the two groups in the proportion needed for exact thirds (fractional weights)
+1950,"1960 census, ages 8-12",1,middle/top,12.0,0.0,0.7116,0.2884,0.3519,children at the cut value are split between the two groups in the proportion needed for exact thirds (fractional weights)
+1960,"1970 census, ages 8-12",1,bottom/middle,12.0,0.0898,0.8124,0.0978,0.4103,children at the cut value are split between the two groups in the proportion needed for exact thirds (fractional weights)
+1960,"1970 census, ages 8-12",1,middle/top,12.0,0.0898,0.8124,0.0978,0.4103,children at the cut value are split between the two groups in the proportion needed for exact thirds (fractional weights)
