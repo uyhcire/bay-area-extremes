@@ -70,6 +70,19 @@ DEFS = {
                    "WKSWORK2", "HRSWORK1", "HRSWORK2", "UHRSWORK", "NCHILD"],
         select={"AGE": ages(16, 64)},
     ),
+    # Brief 2: children with their parents' own records attached (MOMLOC/POPLOC), 1940-1970.
+    "usa_parents": dict(
+        collection="usa",
+        description="child-return brief 2: children 7-23 with parents' schooling, income, work attached",
+        samples=["us1940a", "us1950a", "us1960a", "us1970a"],
+        variables=["YEAR", "SAMPLE", "SERIAL", "PERNUM", "PERWT", "SLWT", "GQ", "AGE", "SEX", "BPL", "NSIBS",
+                   "MOMLOC", "POPLOC", "EDUC", "HIGRADE", "INCWAGE", "INCTOT", "FTOTINC", "EMPSTAT", "CLASSWKR",
+                   "WKSWORK1", "WKSWORK2", "HRSWORK1", "HRSWORK2"],
+        attach={v: ["mother", "father"] for v in
+                ["AGE", "BPL", "EDUC", "HIGRADE", "INCWAGE", "INCTOT", "FTOTINC", "EMPSTAT", "CLASSWKR",
+                 "WKSWORK1", "WKSWORK2", "HRSWORK1", "HRSWORK2", "SLWT"]},
+        select={"AGE": ages(7, 23)},
+    ),
     "cps": dict(
         collection="cps",
         description="child-return: CPS ASEC 1962-2026 earnings, ages 15-67",
@@ -90,6 +103,8 @@ def main(names):
                                samples=d["samples"], variables=d["variables"])
         for var, vals in d["select"].items():
             ext.select_cases(var, vals)
+        for var, who in d.get("attach", {}).items():
+            ext.attach_characteristics(var, who)
         if "EDUC" in d["variables"] and d["collection"] == "usa":
             pass  # EDUCD (detailed) is delivered alongside EDUC by default in IPUMS USA
         client.submit_extract(ext)
