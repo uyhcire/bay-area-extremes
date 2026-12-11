@@ -168,8 +168,8 @@ def run(d, tag, median=True):
     for y in yrs:                                           # calendar years (latest year = months to date)
         rows.append(estimate(d[d.hryear4 == y], f"{y}", median))
     for y in yrs:                                           # the paper's window and the months since
-        a = d[(d.hryear4 == y) & (d.hrmonth <= 7)]; b = d[(d.hryear4 == y) & d.hrmonth.between(8, 10)]
-        rows.append(estimate(a, f"{y} Jan-Jul", median)); rows.append(estimate(b, f"{y} Aug-Oct", median))
+        a = d[(d.hryear4 == y) & (d.hrmonth <= 7)]; b = d[(d.hryear4 == y) & d.hrmonth.between(8, 11)]
+        rows.append(estimate(a, f"{y} Jan-Jul", median)); rows.append(estimate(b, f"{y} Aug-Nov", median))
     res = pd.DataFrame(rows)
     res.to_csv(f"{OUT}/college_premium_{tag}.csv", index=False)
     return res
