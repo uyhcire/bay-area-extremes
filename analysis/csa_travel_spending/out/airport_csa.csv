@@ -1,0 +1,460 @@
+Origin,name,pax,fips,CBSA Code,CBSA Title,CSA Code,CSA Title
+ABE,Lehigh Valley International Airport,226440.0,42077,10900,"Allentown-Bethlehem-Easton, PA-NJ",106,"Allentown-Bethlehem-East Stroudsburg, PA-NJ"
+ABI,Abilene Regional Airport,43390.0,48441,10180,"Abilene, TX",101,"Abilene-Sweetwater, TX"
+ABQ,Albuquerque International Sunport,919410.0,35001,10740,"Albuquerque, NM",105,"Albuquerque-Santa Fe-Los Alamos, NM"
+ABR,Aberdeen Regional Airport,12420.0,46013,10100,"Aberdeen, SD",,
+ABY,Southwest Georgia Regional Airport,14960.0,13095,10500,"Albany, GA",,
+ACK,Nantucket Memorial Airport,6510.0,25019,34880,"Nantucket, MA",,
+ACT,Waco Regional Airport,24120.0,48309,47380,"Waco, TX",,
+ACV,California Redwood Coast-Humboldt County Airport,59250.0,06023,21700,"Eureka-Arcata, CA",,
+ACY,Atlantic City International Airport,179040.0,34001,12100,"Atlantic City-Hammonton, NJ",428,"Philadelphia-Reading-Camden, PA-NJ-DE-MD"
+ADK,Adak Airport,80.0,02016,,,,
+ADQ,Kodiak Airport,24290.0,02150,,,,
+AEX,Alexandria International Airport,30060.0,22079,10780,"Alexandria, LA",,
+AGN,Angoon Seaplane Base,0.0,02105,,,,
+AGS,Augusta Regional At Bush Field,113280.0,13245,12260,"Augusta-Richmond County, GA-SC",,
+AIA,Alliance Municipal Airport,600.0,31013,,,,
+AKN,King Salmon Airport,2400.0,02060,,,,
+ALB,Albany International Airport,605320.0,36001,10580,"Albany-Schenectady-Troy, NY",104,"Albany-Schenectady, NY"
+ALO,Waterloo Regional Airport,4820.0,19013,47940,"Waterloo-Cedar Falls, IA",,
+ALS,San Luis Valley Regional Airport/Bergman Field,1720.0,08003,10480,"Alamosa, CO",,
+ALW,Walla Walla Regional Airport,16070.0,53071,47460,"Walla Walla, WA",314,"Kennewick-Richland-Walla Walla, WA"
+AMA,Rick Husband Amarillo International Airport,162490.0,48375,11100,"Amarillo, TX",108,"Amarillo-Borger, TX"
+ANC,Ted Stevens Anchorage International Airport,597110.0,02020,11260,"Anchorage, AK",,
+AOO,Altoona Blair County Airport,1240.0,42013,11020,"Altoona, PA",107,"Altoona-Huntingdon, PA"
+APN,Alpena County Regional Airport,5370.0,26007,10980,"Alpena, MI",,
+ART,Watertown International Airport,10230.0,36045,48060,"Watertown-Fort Drum, NY",,
+ASE,Aspen-Pitkin County Airport (Sardy Field),44300.0,08097,40090,"Rifle, CO",233,"Edwards-Rifle, CO"
+ATL,Hartsfield Jackson Atlanta International Airport,7300800.0,13063,12060,"Atlanta-Sandy Springs-Roswell, GA",122,"Atlanta--Athens-Clarke County--Sandy Springs, GA-AL"
+ATW,Appleton International Airport,295180.0,55087,11540,"Appleton, WI",118,"Appleton-Oshkosh-Neenah, WI"
+ATY,Watertown Regional Airport,1630.0,46029,47980,"Watertown, SD",,
+AUG,Augusta State Airport,540.0,23011,12300,"Augusta-Waterville, ME",,
+AUS,Austin Bergstrom International Airport,3124740.0,48453,12420,"Austin-Round Rock-San Marcos, TX",,
+AVL,Asheville Regional Airport,376960.0,37021,11700,"Asheville, NC",120,"Asheville-Waynesville-Brevard, NC"
+AVP,Wilkes-Barre/Scranton International Airport,102410.0,42079,42540,"Scranton--Wilkes-Barre, PA",,
+AZA,Mesa Gateway Airport,252110.0,04013,38060,"Phoenix-Mesa-Chandler, AZ",429,"Phoenix-Mesa, AZ"
+AZO,Kalamazoo/Battle Creek International Airport,35220.0,26077,28020,"Kalamazoo-Portage, MI",310,"Kalamazoo-Battle Creek-Portage, MI"
+BDL,Bradley International Airport,1359570.0,09110,25540,"Hartford-West Hartford-East Hartford, CT",405,"New Haven-Hartford-Waterbury, CT"
+BET,Bethel Airport,40630.0,02050,,,,
+BFD,Bradford Regional Airport,240.0,42083,14620,"Bradford, PA",,
+BFF,Western Neb. Rgnl/William B. Heilig Airport,5710.0,31157,42420,"Scottsbluff, NE",,
+BFL,Meadows Field,97280.0,06029,12540,"Bakersfield-Delano, CA",,
+BFM,Mobile Downtown Airport,1670.0,01097,33660,"Mobile, AL",380,"Mobile-Daphne-Fairhope, AL"
+BGM,Greater Binghamton/Edwin A Link field,7070.0,36007,13780,"Binghamton, NY",,
+BGR,Bangor International Airport,123730.0,23019,12620,"Bangor, ME",,
+BHB,Hancock County-Bar Harbor Airport,380.0,23009,,,,
+BHM,Birmingham-Shuttlesworth International Airport,622250.0,01073,13820,"Birmingham, AL",142,"Birmingham-Cullman-Talladega, AL"
+BIH,Eastern Sierra Regional Airport,2010.0,06027,13860,"Bishop, CA",,
+BIL,Billings Logan International Airport,180470.0,30111,13740,"Billings, MT",,
+BIS,Bismarck Municipal Airport,147380.0,38015,13900,"Bismarck, ND",,
+BJI,Bemidji Regional Airport,13150.0,27007,13420,"Bemidji, MN",,
+BKG,Branson Airport,230.0,29213,14700,"Branson, MO",,
+BKW,Raleigh County Memorial Airport,1230.0,54081,13220,"Beckley, WV",,
+BLI,Bellingham International Airport,118950.0,53073,13380,"Bellingham, WA",,
+BLV,Scott AFB/Midamerica Airport,105660.0,17163,41180,"St. Louis, MO-IL",476,"St. Louis-St. Charles-Farmington, MO-IL"
+BMI,Central Illinois Regional Airport at Bloomington-Normal,71200.0,17113,14010,"Bloomington, IL",145,"Bloomington-Pontiac, IL"
+BNA,Nashville International Airport,2791830.0,47037,34980,"Nashville-Davidson--Murfreesboro--Franklin, TN",400,"Nashville-Davidson--Murfreesboro, TN"
+BOI,Boise Air Terminal/Gowen Field,934000.0,16001,14260,"Boise City, ID",147,"Boise City-Mountain Home-Ontario, ID-OR"
+BOS,Boston Logan International Airport,5289070.0,25025,14460,"Boston-Cambridge-Newton, MA-NH",148,"Boston-Worcester-Providence, MA-RI-NH"
+BPT,Jack Brooks Regional Airport,14690.0,48245,13140,"Beaumont-Port Arthur, TX",,
+BQK,Brunswick Golden Isles Airport,14600.0,13127,15260,"Brunswick-St. Simons, GA",,
+BQN,Rafael Hernández International Airport,77180.0,72005,10380,"Aguadilla, PR",364,"Mayagüez-Aguadilla, PR"
+BRD,Brainerd Lakes Regional Airport,6880.0,27035,14660,"Brainerd, MN",,
+BRL,Southeast Iowa Regional Airport,440.0,19057,15460,"Burlington, IA-IL",161,"Burlington-Fort Madison, IA-IL"
+BRO,Brownsville South Padre Island International Airport,28030.0,48061,15180,"Brownsville-Harlingen, TX",154,"Brownsville-Harlingen-Raymondville, TX"
+BRW,Wiley Post Will Rogers Memorial Airport,12000.0,02185,,,,
+BTM,Bert Mooney Airport,7590.0,30093,15580,"Butte-Silver Bow, MT",,
+BTR,Baton Rouge Metropolitan Airport,149470.0,22033,12940,"Baton Rouge, LA",132,"Baton Rouge-Hammond, LA"
+BTV,Patrick Leahy Burlington International Airport,254700.0,50007,15540,"Burlington-South Burlington, VT",162,"Burlington-South Burlington-Barre, VT"
+BUF,Buffalo Niagara International Airport,870630.0,36029,15380,"Buffalo-Cheektowaga, NY",160,"Buffalo-Cheektowaga-Olean, NY"
+BUR,Hollywood Burbank/Bob Hope Airport,1178730.0,06037,31080,"Los Angeles-Long Beach-Anaheim, CA",348,"Los Angeles-Long Beach, CA"
+BWI,Baltimore/Washington International Thurgood Marshall Airport,3292400.0,24003,12580,"Baltimore-Columbia-Towson, MD",548,"Washington-Baltimore-Arlington, DC-MD-VA-WV-PA"
+BZN,Bozeman Yellowstone International Airport,289740.0,30031,14580,"Bozeman, MT",,
+CAE,Columbia Metropolitan Airport,237880.0,45063,17900,"Columbia, SC",192,"Columbia-Sumter-Orangeburg, SC"
+CAK,Akron Canton Regional Airport,200960.0,39153,10420,"Akron, OH",184,"Cleveland-Akron-Canton, OH"
+CDB,Cold Bay Airport,0.0,02013,,,,
+CDC,Cedar City Regional Airport,4560.0,49021,16260,"Cedar City, UT",,
+CDR,Chadron Municipal Airport,110.0,31045,,,,
+CDV,Merle K (Mudhole) Smith Airport,4290.0,02063,,,,
+CEZ,Cortez Municipal Airport,460.0,08083,,,,
+CGI,Cape Girardeau Regional Airport,1200.0,29201,43460,"Sikeston, MO",164,"Cape Girardeau-Sikeston, MO-IL"
+CHA,Chattanooga Metropolitan Airport (Lovell Field),235030.0,47065,16860,"Chattanooga, TN-GA",174,"Chattanooga-Cleveland-Dalton, TN-GA-AL"
+CHO,Charlottesville Albemarle Airport,139560.0,51003,16820,"Charlottesville, VA",,
+CHS,Charleston International Airport,794150.0,45019,16700,"Charleston-North Charleston, SC",,
+CID,The Eastern Iowa Airport,363850.0,19113,16300,"Cedar Rapids, IA",168,"Cedar Rapids-Iowa City, IA"
+CIU,Chippewa County International Airport,13010.0,26033,42300,"Sault Ste. Marie, MI",,
+CKB,North Central West Virginia Airport,19120.0,54033,17220,"Clarksburg, WV",242,"Fairmont-Clarksburg, WV"
+CLD,McClellan-Palomar Airport,6010.0,06073,41740,"San Diego-Chula Vista-Carlsbad, CA",,
+CLE,Cleveland Hopkins International Airport,1949070.0,39035,17410,"Cleveland, OH",184,"Cleveland-Akron-Canton, OH"
+CLL,Easterwood Field,24530.0,48041,17780,"College Station-Bryan, TX",,
+CLT,Charlotte Douglas International Airport,3365660.0,37119,16740,"Charlotte-Concord-Gastonia, NC-SC",172,"Charlotte-Concord, NC-SC"
+CMH,John Glenn Columbus International Airport,1733710.0,39049,18140,"Columbus, OH",198,"Columbus-Marion-Zanesville, OH"
+CMI,University of Illinois Willard Airport,39750.0,17019,16580,"Champaign-Urbana, IL",169,"Champaign-Urbana-Danville, IL"
+CMX,Houghton County Memorial Airport,10060.0,26061,26340,"Houghton, MI",,
+CNM,Cavern City Air Terminal,0.0,35015,16100,"Carlsbad-Artesia, NM",,
+CNY,Canyonlands Regional Airport,560.0,49019,,,,
+COD,Yellowstone Regional Airport,10970.0,56029,17650,"Cody, WY",,
+COS,Colorado Springs Airport,445960.0,08041,17820,"Colorado Springs, CO",,
+COU,Columbia Regional Airport,46320.0,29019,17860,"Columbia, MO",190,"Columbia-Jefferson City-Moberly, MO"
+CPR,Casper-Natrona County International Airport,44280.0,56025,16220,"Casper, WY",,
+CPX,Benjamin Rivera Noriega Airport,0.0,72049,,,,
+CRP,Corpus Christi International Airport,123420.0,48355,18580,"Corpus Christi, TX",204,"Corpus Christi-Kingsville-Alice, TX"
+CRW,Yeager Airport,85470.0,54039,16620,"Charleston, WV",170,"Charleston-Huntington-Ashland, WV-OH-KY"
+CSG,Columbus Airport,18130.0,13215,17980,"Columbus, GA-AL",194,"Columbus-Auburn-Opelika, GA-AL"
+CVG,Cincinnati Northern Kentucky International Airport,1930510.0,21015,17140,"Cincinnati, OH-KY-IN",178,"Cincinnati-Wilmington, OH-KY-IN"
+CVN,Clovis Municipal Airport,1350.0,35009,17580,"Clovis, NM",,
+CWA,Central Wisconsin Airport,32370.0,55073,48140,"Wausau, WI",554,"Wausau-Stevens Point-Wisconsin Rapids, WI"
+CYS,Cheyenne Regional Jerry Olson Field,14040.0,56021,16940,"Cheyenne, WY",,
+DAB,Daytona Beach International Airport,99910.0,12127,19660,"Deltona-Daytona Beach-Ormond Beach, FL",422,"Orlando-Lakeland-Deltona, FL"
+DAL,Dallas Love Field,2054960.0,48113,19100,"Dallas-Fort Worth-Arlington, TX",206,"Dallas-Fort Worth, TX-OK"
+DAY,James M. Cox Dayton International Airport,260210.0,39113,19430,"Dayton-Kettering-Beavercreek, OH",212,"Dayton-Springfield-Kettering, OH"
+DBQ,Dubuque Regional Airport,910.0,19061,20220,"Dubuque, IA",,
+DCA,Ronald Reagan Washington National Airport,3160600.0,51013,47900,"Washington-Arlington-Alexandria, DC-VA-MD-WV",548,"Washington-Baltimore-Arlington, DC-MD-VA-WV-PA"
+DDC,Dodge City Regional Airport,3010.0,20057,19980,"Dodge City, KS",,
+DEC,Decatur Airport,4800.0,17115,19500,"Decatur, IL",,
+DEN,Denver International Airport,6955480.0,08031,19740,"Denver-Aurora-Centennial, CO",216,"Denver-Aurora-Greeley, CO"
+DFW,Dallas Fort Worth International Airport,6346500.0,48439,19100,"Dallas-Fort Worth-Arlington, TX",206,"Dallas-Fort Worth, TX-OK"
+DHN,Dothan Regional Airport,16760.0,01045,37120,"Ozark, AL",222,"Dothan-Enterprise-Ozark, AL"
+DIK,Dickinson Theodore Roosevelt Regional Airport,10170.0,38089,19860,"Dickinson, ND",,
+DLG,Dillingham Airport,9220.0,02070,,,,
+DLH,Duluth International Airport,59140.0,27137,20260,"Duluth, MN-WI",228,"Duluth-Grand Rapids, MN-WI"
+DRO,Durango La Plata County Airport,88610.0,08067,20420,"Durango, CO",,
+DSM,Des Moines International Airport,653070.0,19153,19780,"Des Moines-West Des Moines, IA",218,"Des Moines-West Des Moines-Ames, IA"
+DTW,Detroit Metropolitan Wayne County Airport,4518040.0,26163,19820,"Detroit-Warren-Dearborn, MI",220,"Detroit-Warren-Ann Arbor, MI"
+DUJ,DuBois Regional Airport,640.0,42065,,,,
+DUT,Tom Madsen (Dutch Harbor) Airport,80.0,02016,,,,
+DVL,Devils Lake Regional Airport,2880.0,38071,,,,
+EAR,Kearney Regional Airport,7870.0,31019,28260,"Kearney, NE",,
+EAT,Pangborn Memorial Airport,21070.0,53017,48300,"Wenatchee-East Wenatchee, WA",,
+EAU,Chippewa Valley Regional Airport,9710.0,55017,20740,"Eau Claire, WI",232,"Eau Claire-Menomonie, WI"
+ECP,Northwest Florida Beaches International Airport,162020.0,12005,37460,"Panama City-Panama City Beach, FL",,
+EGE,Eagle County Regional Airport,37060.0,08037,20780,"Edwards, CO",233,"Edwards-Rifle, CO"
+EKO,Elko Regional Airport,5520.0,32007,21220,"Elko, NV",,
+ELD,South Arkansas Regional Airport at Goodwin Field,70.0,05139,20980,"El Dorado, AR",,
+ELM,Elmira Corning Regional Airport,47250.0,36015,21300,"Elmira, NY",236,"Elmira-Corning, NY"
+ELP,El Paso International Airport,714010.0,48141,21340,"El Paso, TX",238,"El Paso-Las Cruces, TX-NM"
+ENA,Kenai Municipal Airport,10.0,02122,,,,
+ERI,Erie International Tom Ridge Field,28830.0,42049,21500,"Erie, PA",240,"Erie-Meadville, PA"
+ESC,Delta County Airport,8240.0,26041,21540,"Escanaba, MI",,
+EUG,Eugene Airport,289790.0,41039,21660,"Eugene-Springfield, OR",,
+EVV,Evansville Regional Airport,96040.0,18163,21780,"Evansville, IN",241,"Evansville-Henderson, IN-KY"
+EWN,Coastal Carolina Regional Airport,35480.0,37049,35100,"New Bern, NC",404,"New Bern-Morehead City, NC"
+EWR,Newark Liberty International Airport,5599330.0,34013,35620,"New York-Newark-Jersey City, NY-NJ",408,"New York-Newark, NY-NJ-CT-PA"
+EYW,Key West International Airport,48420.0,12087,28580,"Key West-Key Largo, FL",370,"Miami-Port St. Lucie-Fort Lauderdale, FL"
+FAI,Fairbanks International Airport,142760.0,02090,21820,"Fairbanks-College, AK",,
+FAR,Hector International Airport,262560.0,38017,22020,"Fargo, ND-MN",244,"Fargo-Wahpeton, ND-MN"
+FAT,Fresno Yosemite International Airport,433310.0,06019,23420,"Fresno, CA",260,"Fresno-Hanford-Corcoran, CA"
+FAY,Fayetteville Regional Airport - Grannis Field,63540.0,37051,22180,"Fayetteville, NC",246,"Fayetteville-Lumberton-Pinehurst, NC"
+FCA,Glacier Park International Airport,117420.0,30029,28060,"Kalispell, MT",,
+FLG,Flagstaff Pulliam Airport,24650.0,04005,22380,"Flagstaff, AZ",,
+FLL,Fort Lauderdale Hollywood International Airport,2411230.0,12011,33100,"Miami-Fort Lauderdale-West Palm Beach, FL",370,"Miami-Port St. Lucie-Fort Lauderdale, FL"
+FLO,Florence Regional Airport,10640.0,45041,22500,"Florence, SC",,
+FMN,Four Corners Regional Airport,760.0,35045,22140,"Farmington, NM",,
+FNL,Northern Colorado Regional Airport,0.0,08069,22660,"Fort Collins-Loveland, CO",,
+FNT,Bishop International Airport,158290.0,26049,22420,"Flint, MI",220,"Detroit-Warren-Ann Arbor, MI"
+FOD,Fort Dodge Regional Airport,2860.0,19187,22700,"Fort Dodge, IA",,
+FSD,Sioux Falls Regional Airport,322700.0,46099,43620,"Sioux Falls, SD-MN",,
+FSM,Fort Smith Regional Airport,23940.0,05131,22900,"Fort Smith, AR-OK",,
+FWA,Fort Wayne International Airport,212850.0,18003,23060,"Fort Wayne, IN",258,"Fort Wayne-Huntington-Auburn, IN"
+GCC,Northeast Wyoming Regional Airport,12930.0,56005,23940,"Gillette, WY",,
+GCK,Garden City Regional Airport,12320.0,20055,23780,"Garden City, KS",,
+GDV,Dawson Community Airport,70.0,30021,,,,
+GEG,Spokane International Airport,760230.0,53063,44060,"Spokane-Spokane Valley, WA",518,"Spokane-Spokane Valley-Coeur d'Alene, WA-ID"
+GFK,Grand Forks International Airport,44630.0,38035,24220,"Grand Forks, ND-MN",,
+GGG,East Texas Regional Airport,15930.0,48183,30980,"Longview, TX",,
+GGW,Glasgow Valley County Airport Wokal Field,60.0,30105,,,,
+GJT,Grand Junction Regional Airport,107660.0,08077,24300,"Grand Junction, CO",,
+GLH,Mid Delta Regional Airport,340.0,28151,24740,"Greenville, MS",,
+GNV,Gainesville Regional Airport,107930.0,12001,23540,"Gainesville, FL",264,"Gainesville-Lake City, FL"
+GPT,Gulfport Biloxi International Airport,100610.0,28047,25060,"Gulfport-Biloxi, MS",,
+GRB,Austin Straubel International Airport,126700.0,55009,24580,"Green Bay, WI",267,"Green Bay-Shawano, WI"
+GRI,Central Nebraska Regional Airport,35900.0,31079,24260,"Grand Island, NE",,
+GRK,Killeen Regional Airport / Robert Gray Army Airfield,38490.0,48027,28660,"Killeen-Temple, TX",,
+GRR,Gerald R. Ford International Airport,878200.0,26081,24340,"Grand Rapids-Wyoming-Kentwood, MI",266,"Grand Rapids-Wyoming, MI"
+GSO,Piedmont Triad International Airport,405080.0,37081,24660,"Greensboro-High Point, NC",268,"Greensboro--Winston-Salem--High Point, NC"
+GSP,Greenville-Spartanburg International Airport,540810.0,45083,43900,"Spartanburg, SC",273,"Greenville-Spartanburg-Anderson, SC"
+GST,Gustavus Airport,130.0,02105,,,,
+GTF,Great Falls International Airport,77570.0,30013,24500,"Great Falls, MT",,
+GTR,Golden Triangle Regional Airport,18700.0,28087,18060,"Columbus, MS",523,"Starkville-Columbus, MS"
+GUC,Gunnison Crested Butte Regional Airport,12500.0,08051,,,,
+GUF,Jack Edwards National Airport,790.0,01003,19300,"Daphne-Fairhope-Foley, AL",380,"Mobile-Daphne-Fairhope, AL"
+GUM,Antonio B. Won Pat International Airport,26650.0,66010,,,,
+HDN,Yampa Valley Airport,27290.0,08107,44460,"Steamboat Springs, CO",,
+HGR,Hagerstown Regional Richard A Henson Field,24910.0,24043,25180,"Hagerstown-Martinsburg, MD-WV",548,"Washington-Baltimore-Arlington, DC-MD-VA-WV-PA"
+HHH,Hilton Head Airport,11840.0,45013,25940,"Hilton Head Island-Bluffton-Port Royal, SC",,
+HIB,Range Regional Airport,5210.0,27137,20260,"Duluth, MN-WI",228,"Duluth-Grand Rapids, MN-WI"
+HLN,Helena Regional Airport,42310.0,30049,25740,"Helena, MT",,
+HNH,Hoonah Airport,0.0,02105,,,,
+HNL,Daniel K. Inouye International Airport,1603430.0,15003,46520,"Urban Honolulu, HI",,
+HNM,Hana Airport,0.0,15009,27980,"Kahului-Wailuku, HI",,
+HNS,Haines Airport,0.0,02100,,,,
+HOB,Lea County Regional Airport,11280.0,35025,26020,"Hobbs, NM",,
+HOM,Homer Airport,150.0,02122,,,,
+HOT,Memorial Field Airport,170.0,05051,26300,"Hot Springs, AR",284,"Hot Springs-Malvern, AR"
+HOU,William P. Hobby Airport,1692560.0,48201,26420,"Houston-Pasadena-The Woodlands, TX",288,"Houston-Pasadena, TX"
+HPN,Westchester County Airport,491520.0,36119,35620,"New York-Newark-Jersey City, NY-NJ",408,"New York-Newark, NY-NJ-CT-PA"
+HRL,Valley International Airport,145360.0,48061,15180,"Brownsville-Harlingen, TX",154,"Brownsville-Harlingen-Raymondville, TX"
+HRO,Boone County Airport,170.0,05009,25460,"Harrison, AR",,
+HSV,Huntsville International Airport,330420.0,01089,26620,"Huntsville, AL",290,"Huntsville-Decatur-Albertville, AL-TN"
+HTS,Tri-State Airport / Milton J. Ferguson Field,52830.0,54099,26580,"Huntington-Ashland, WV-KY-OH",170,"Charleston-Huntington-Ashland, WV-OH-KY"
+HVN,Tweed New Haven Airport,389840.0,09170,35300,"New Haven, CT",405,"New Haven-Hartford-Waterbury, CT"
+HVR,Havre City County Airport,60.0,30041,,,,
+HYA,Cape Cod Gateway Airport,1630.0,25001,12700,"Barnstable Town, MA",148,"Boston-Worcester-Providence, MA-RI-NH"
+HYS,Hays Regional Airport,7280.0,20051,25700,"Hays, KS",,
+IAD,Washington Dulles International Airport,2198460.0,51107,47900,"Washington-Arlington-Alexandria, DC-VA-MD-WV",548,"Washington-Baltimore-Arlington, DC-MD-VA-WV-PA"
+IAG,Niagara Falls International Airport,29930.0,36063,15380,"Buffalo-Cheektowaga, NY",160,"Buffalo-Cheektowaga-Olean, NY"
+IAH,George Bush Intercontinental Airport,4104070.0,48201,26420,"Houston-Pasadena-The Woodlands, TX",288,"Houston-Pasadena, TX"
+ICT,Wichita Dwight D. Eisenhower National Airport,337590.0,20173,48620,"Wichita, KS",556,"Wichita-Arkansas City-Winfield, KS"
+IDA,Idaho Falls Regional Airport,122890.0,16019,26820,"Idaho Falls, ID",292,"Idaho Falls-Rexburg-Blackfoot, ID"
+IFP,Laughlin Bullhead International Airport,0.0,04015,29420,"Lake Havasu City-Kingman, AZ",,
+ILG,Wilmington Airport,89270.0,10003,37980,"Philadelphia-Camden-Wilmington, PA-NJ-DE-MD",428,"Philadelphia-Reading-Camden, PA-NJ-DE-MD"
+ILM,Wilmington International Airport,318870.0,37129,48900,"Wilmington, NC",,
+IMT,Ford Airport,9950.0,26043,27020,"Iron Mountain, MI-WI",361,"Marinette-Iron Mountain, WI-MI"
+IND,Indianapolis International Airport,1971100.0,18097,26900,"Indianapolis-Carmel-Greenwood, IN",294,"Indianapolis-Carmel-Muncie, IN"
+INL,Falls International Airport,3770.0,27071,,,,
+IPL,Imperial County Airport,130.0,06025,20940,"El Centro, CA",,
+IPT,Williamsport Regional Airport,420.0,42081,48700,"Williamsport, PA",558,"Williamsport-Lock Haven, PA"
+IRK,Kirksville Regional Airport,680.0,29001,28860,"Kirksville, MO",,
+ISP,Long Island MacArthur Airport,318390.0,36103,35620,"New York-Newark-Jersey City, NY-NJ",408,"New York-Newark, NY-NJ-CT-PA"
+ITH,Ithaca Tompkins Regional Airport,20700.0,36109,27060,"Ithaca, NY",296,"Ithaca-Cortland, NY"
+ITO,Hilo International Airport,205150.0,15001,25900,"Hilo-Kailua, HI",,
+IWD,Gogebic Iron County Airport,550.0,26053,,,,
+JAC,Jackson Hole Airport,60640.0,56039,27220,"Jackson, WY-ID",,
+JAN,Jackson-Medgar Wiley Evers International Airport,222230.0,28121,27140,"Jackson, MS",298,"Jackson-Vicksburg-Brookhaven, MS"
+JAX,Jacksonville International Airport,1153240.0,12031,27260,"Jacksonville, FL",300,"Jacksonville-Kingsland-Palatka, FL-GA"
+JBR,Jonesboro Municipal Airport,50.0,05031,27860,"Jonesboro, AR",308,"Jonesboro-Paragould, AR"
+JFK,John F. Kennedy International Airport,3603710.0,36081,35620,"New York-Newark-Jersey City, NY-NJ",408,"New York-Newark, NY-NJ-CT-PA"
+JHM,Kapalua Airport,0.0,15009,27980,"Kahului-Wailuku, HI",,
+JLN,Joplin Regional Airport,7060.0,29097,27900,"Joplin, MO-KS",309,"Joplin-Miami, MO-OK-KS"
+JMS,Jamestown Regional Airport,4050.0,38093,27420,"Jamestown, ND",,
+JNU,Juneau International Airport,89200.0,02110,27940,"Juneau, AK",,
+JST,John Murtha Johnstown Cambria County Airport,7840.0,42021,27780,"Johnstown, PA",306,"Johnstown-Somerset, PA"
+KAE,Kake Seaplane Base,0.0,02198,,,,
+KLW,Klawock Airport,0.0,02198,,,,
+KOA,Ellison Onizuka Kona International Airport at Keāhole,220360.0,15001,25900,"Hilo-Kailua, HI",,
+KSM,St Mary's Airport,0.0,02158,,,,
+KTN,Ketchikan International Airport,34550.0,02130,28540,"Ketchikan, AK",,
+LAF,Purdue University Airport,1060.0,18157,29200,"Lafayette-West Lafayette, IN",320,"Lafayette-West Lafayette-Frankfort, IN"
+LAL,Lakeland Linder International Airport,23710.0,12105,29460,"Lakeland-Winter Haven, FL",422,"Orlando-Lakeland-Deltona, FL"
+LAN,Capital Region International Airport,47790.0,26037,29620,"Lansing-East Lansing, MI",330,"Lansing-East Lansing-Owosso, MI"
+LAR,Laramie Regional Airport,6920.0,56001,29660,"Laramie, WY",,
+LAS,Harry Reid International Airport,2349130.0,32003,29820,"Las Vegas-Henderson-North Las Vegas, NV",332,"Las Vegas-Henderson, NV"
+LAW,Lawton Fort Sill Regional Airport,14570.0,40031,30020,"Lawton, OK",334,"Lawton-Duncan, OK"
+LAX,Los Angeles International Airport,6454990.0,06037,31080,"Los Angeles-Long Beach-Anaheim, CA",348,"Los Angeles-Long Beach, CA"
+LBB,Lubbock Preston Smith International Airport,228700.0,48303,31180,"Lubbock, TX",352,"Lubbock-Plainview, TX"
+LBE,Arnold Palmer Regional Airport,38590.0,42129,38300,"Pittsburgh, PA",430,"Pittsburgh-Weirton-Steubenville, PA-OH-WV"
+LBF,North Platte Regional Airport Lee Bird Field,6090.0,31111,35820,"North Platte, NE",,
+LBL,Liberal Mid-America Regional Airport,2920.0,20175,30580,"Liberal, KS",,
+LCH,Lake Charles Regional Airport,39020.0,22019,29340,"Lake Charles, LA",324,"Lake Charles-DeRidder, LA"
+LCK,Rickenbacker International Airport,85840.0,39049,18140,"Columbus, OH",198,"Columbus-Marion-Zanesville, OH"
+LEB,Lebanon Municipal Airport,1010.0,33009,30150,"Lebanon-Claremont, NH-VT",,
+LEX,Blue Grass Airport,324420.0,21067,30460,"Lexington-Fayette, KY",336,"Lexington-Fayette--Richmond--Frankfort, KY"
+LFT,Lafayette Regional Airport,113330.0,22055,29180,"Lafayette, LA",318,"Lafayette-New Iberia-Opelousas, LA"
+LGA,LaGuardia Airport,4047680.0,36081,35620,"New York-Newark-Jersey City, NY-NJ",408,"New York-Newark, NY-NJ-CT-PA"
+LGB,Long Beach International Airport,666930.0,06037,31080,"Los Angeles-Long Beach-Anaheim, CA",348,"Los Angeles-Long Beach, CA"
+LIH,Lihue Airport,197630.0,15007,28180,"Kapaa, HI",,
+LIT,Bill & Hillary Clinton National Airport/Adams Field,418100.0,05119,30780,"Little Rock-North Little Rock-Conway, AR",340,"Little Rock-North Little Rock, AR"
+LNK,Lincoln Airport,54580.0,31109,30700,"Lincoln, NE",339,"Lincoln-Beatrice, NE"
+LNS,Lancaster Airport,6090.0,42071,29540,"Lancaster, PA",,
+LNY,Lanai Airport,20.0,15009,27980,"Kahului-Wailuku, HI",,
+LRD,Laredo International Airport,54520.0,48479,29700,"Laredo, TX",,
+LSE,La Crosse Regional Airport,15530.0,55063,29100,"La Crosse-Onalaska, WI-MN",317,"La Crosse-Onalaska-Sparta, WI-MN"
+LWB,Greenbrier Valley Airport,1040.0,54025,,,,
+LWS,Lewiston Nez Perce County Airport,22040.0,16069,30300,"Lewiston, ID-WA",,
+LYH,Lynchburg Regional Airport - Preston Glenn Field,33580.0,51031,31340,"Lynchburg, VA",,
+MAF,Midland International Air and Space Port,264850.0,48329,33260,"Midland, TX",372,"Midland-Odessa-Andrews, TX"
+MAZ,Eugenio Maria De Hostos Airport,220.0,72097,32420,"Mayagüez, PR",364,"Mayagüez-Aguadilla, PR"
+MBL,Manistee County Blacker Airport,740.0,26101,,,,
+MBS,MBS International Airport,53100.0,26145,40980,"Saginaw, MI",474,"Saginaw-Midland-Bay City, MI"
+MCI,Kansas City International Airport,2147890.0,29165,28140,"Kansas City, MO-KS",312,"Kansas City-Overland Park-Kansas City, MO-KS"
+MCK,McCook Ben Nelson Regional Airport,370.0,31145,,,,
+MCN,Middle Georgia Regional Airport,0.0,13021,31420,"Macon-Bibb County, GA",356,"Macon-Bibb County--Warner Robins, GA"
+MCO,Orlando International Airport,3486470.0,12095,36740,"Orlando-Kissimmee-Sanford, FL",422,"Orlando-Lakeland-Deltona, FL"
+MCW,Mason City Municipal Airport,2390.0,19033,32380,"Mason City, IA",,
+MDT,Harrisburg International Airport,324540.0,42043,25420,"Harrisburg-Carlisle, PA",276,"Harrisburg-York-Lebanon, PA"
+MDW,Chicago Midway International Airport,2452770.0,17031,16980,"Chicago-Naperville-Elgin, IL-IN",176,"Chicago-Naperville, IL-IN-WI"
+MEI,Key Field / Meridian Regional Airport,5660.0,28075,32940,"Meridian, MS",,
+MEM,Frederick W. Smith International Airport,846810.0,47157,32820,"Memphis, TN-MS-AR",368,"Memphis-Clarksdale-Forrest City, TN-MS-AR"
+MFE,McAllen Miller International Airport,216340.0,48215,32580,"McAllen-Edinburg-Mission, TX",365,"McAllen-Edinburg, TX"
+MFR,Rogue Valley International-Medford Airport,183690.0,41029,32780,"Medford, OR",366,"Medford-Grants Pass, OR"
+MGM,Montgomery Regional (Dannelly Field) Airport,62370.0,01101,33860,"Montgomery, AL",388,"Montgomery-Selma, AL"
+MGW,Morgantown Municipal Airport Walter L. (Bill) Hart Field,2920.0,54061,34060,"Morgantown, WV",,
+MHK,Manhattan Regional Airport,37720.0,20161,31740,"Manhattan, KS",,
+MHT,Manchester-Boston Regional Airport,282600.0,33015,14460,"Boston-Cambridge-Newton, MA-NH",148,"Boston-Worcester-Providence, MA-RI-NH"
+MIA,Miami International Airport,1915460.0,12086,33100,"Miami-Fort Lauderdale-West Palm Beach, FL",370,"Miami-Port St. Lucie-Fort Lauderdale, FL"
+MKE,General Mitchell International Airport,1193560.0,55079,33340,"Milwaukee-Waukesha, WI",376,"Milwaukee-Racine-Waukesha, WI"
+MKG,Muskegon County Airport,940.0,26121,34740,"Muskegon-Norton Shores, MI",266,"Grand Rapids-Wyoming, MI"
+MKK,Molokai Airport,70.0,15009,27980,"Kahului-Wailuku, HI",,
+MKL,McKellar-Sipes Regional Airport,240.0,47113,27180,"Jackson, TN",,
+MLB,Melbourne Orlando International Airport,78830.0,12009,37340,"Palm Bay-Melbourne-Titusville, FL",,
+MLI,Quad City International Airport,154490.0,17161,19340,"Davenport-Moline-Rock Island, IA-IL",209,"Davenport-Moline, IA-IL"
+MLU,Monroe Regional Airport,44380.0,22073,33740,"Monroe, LA",384,"Monroe-Ruston, LA"
+MOB,Mobile Regional Airport,102810.0,01097,33660,"Mobile, AL",380,"Mobile-Daphne-Fairhope, AL"
+MOT,Minot International Airport,86090.0,38101,33500,"Minot, ND",,
+MQT,Marquette Sawyer Regional Airport,16470.0,26103,32100,"Marquette, MI",,
+MRY,Monterey Regional Airport,91640.0,06053,41500,"Salinas, CA",,
+MSL,Northwest Alabama Regional Airport,660.0,01033,22520,"Florence-Muscle Shoals, AL",250,"Florence-Muscle Shoals-Russellville, AL"
+MSN,Dane County Regional Truax Field,501160.0,55025,31540,"Madison, WI",357,"Madison-Janesville-Beloit, WI"
+MSO,Missoula Montana Airport,175100.0,30063,33540,"Missoula, MT",,
+MSP,Minneapolis–Saint Paul International Airport / Wold–Chamberlain Field,4959080.0,27053,33460,"Minneapolis-St. Paul-Bloomington, MN-WI",378,"Minneapolis-St. Paul, MN-WI"
+MSS,Massena International Airport Richards Field,220.0,36089,32390,"Massena-Ogdensburg, NY",,
+MSY,Louis Armstrong New Orleans International Airport,1366030.0,22051,35380,"New Orleans-Metairie, LA",406,"New Orleans-Metairie-Slidell, LA-MS"
+MTJ,Montrose Regional Airport,51970.0,08085,33940,"Montrose, CO",,
+MUE,Waimea Kohala Airport,0.0,15001,25900,"Hilo-Kailua, HI",,
+MVY,Martha's Vineyard Airport,4040.0,25007,47240,"Vineyard Haven, MA",,
+MWA,Veterans Airport of Southern Illinois,1400.0,17199,32060,"Marion-Herrin, IL",166,"Carbondale-Marion-Herrin, IL"
+MYR,Myrtle Beach International Airport,360540.0,45051,34820,"Myrtle Beach-Conway-North Myrtle Beach, SC",396,"Myrtle Beach-Conway, SC"
+OAJ,Albert J Ellis Airport,54270.0,37133,27340,"Jacksonville, NC",,
+OAK,Oakland San Francisco Bay Airport,1789750.0,06001,41860,"San Francisco-Oakland-Fremont, CA",488,"San Jose-San Francisco-Oakland, CA"
+OGD,Ogden Hinckley Airport,8520.0,49057,36260,"Ogden, UT",482,"Salt Lake City-Provo-Orem, UT-ID"
+OGG,Kahului International Airport,363830.0,15009,27980,"Kahului-Wailuku, HI",,
+OGS,Ogdensburg International Airport,4990.0,36089,32390,"Massena-Ogdensburg, NY",,
+OKC,OKC Will Rogers World Airport,833330.0,40109,36420,"Oklahoma City, OK",416,"Oklahoma City-Shawnee, OK"
+OLF,L M Clayton Airport,90.0,30085,,,,
+OMA,Eppley Airfield,1018970.0,31055,36540,"Omaha, NE-IA",420,"Omaha-Fremont, NE-IA"
+OME,Nome Airport,18160.0,02180,,,,
+ONT,Ontario International Airport,1288760.0,06071,40140,"Riverside-San Bernardino-Ontario, CA",348,"Los Angeles-Long Beach, CA"
+ORD,Chicago O'Hare International Airport,6817360.0,17031,16980,"Chicago-Naperville-Elgin, IL-IN",176,"Chicago-Naperville, IL-IN-WI"
+ORF,Norfolk International Airport,833330.0,51710,47260,"Virginia Beach-Chesapeake-Norfolk, VA-NC",545,"Virginia Beach-Chesapeake, VA-NC"
+ORH,Worcester Regional Airport,53810.0,25027,49340,"Worcester, MA",148,"Boston-Worcester-Providence, MA-RI-NH"
+OTH,Southwest Oregon Regional Airport,4610.0,41011,18300,"Coos Bay-North Bend, OR",,
+OTZ,Ralph Wien Memorial Airport,15300.0,02188,,,,
+OWB,Owensboro Daviess County Airport,580.0,21059,36980,"Owensboro, KY",,
+PAE,Seattle Paine Field International Airport,148550.0,53061,42660,"Seattle-Tacoma-Bellevue, WA",500,"Seattle-Tacoma, WA"
+PAH,Barkley Regional Airport,2290.0,21145,37140,"Paducah, KY-IL",424,"Paducah-Mayfield, KY-IL"
+PBG,Plattsburgh International Airport,46270.0,36019,38460,"Plattsburgh, NY",,
+PBI,,948250.0,,,,,
+PDT,Eastern Oregon Regional Airport at Pendleton,80.0,41059,25840,"Hermiston-Pendleton, OR",,
+PDX,Portland International Airport,2970000.0,41051,38900,"Portland-Vancouver-Hillsboro, OR-WA",440,"Portland-Vancouver-Salem, OR-WA"
+PEC,Pelican Seaplane Base,0.0,02105,,,,
+PGA,Page Municipal Airport,340.0,04005,22380,"Flagstaff, AZ",,
+PGD,Punta Gorda Airport,198850.0,12015,39460,"Punta Gorda, FL",412,"North Port-Bradenton, FL"
+PGV,Pitt-Greenville Airport,18890.0,37147,24780,"Greenville, NC",274,"Greenville-Washington, NC"
+PHF,Newport News Williamsburg International Airport,26000.0,51700,47260,"Virginia Beach-Chesapeake-Norfolk, VA-NC",545,"Virginia Beach-Chesapeake, VA-NC"
+PHL,Philadelphia International Airport,4401010.0,42045,37980,"Philadelphia-Camden-Wilmington, PA-NJ-DE-MD",428,"Philadelphia-Reading-Camden, PA-NJ-DE-MD"
+PHX,Phoenix Sky Harbor International Airport,5042400.0,04013,38060,"Phoenix-Mesa-Chandler, AZ",429,"Phoenix-Mesa, AZ"
+PIA,General Wayne A. Downing Peoria International Airport,190370.0,17143,37900,"Peoria, IL",427,"Peoria-Canton, IL"
+PIB,Hattiesburg Laurel Regional Airport,3630.0,28067,29860,"Laurel, MS",279,"Hattiesburg-Laurel, MS"
+PIE,St. Petersburg Clearwater International Airport,307750.0,12103,45300,"Tampa-St. Petersburg-Clearwater, FL",,
+PIH,Pocatello Regional Airport,11990.0,16077,,,,
+PIR,Pierre Regional Airport,3570.0,46065,38180,"Pierre, SD",,
+PIT,Pittsburgh International Airport,1845400.0,42003,38300,"Pittsburgh, PA",430,"Pittsburgh-Weirton-Steubenville, PA-OH-WV"
+PKB,Mid Ohio Valley Regional Airport,1270.0,54107,37620,"Parkersburg-Vienna, WV",425,"Parkersburg-Marietta-Vienna, WV-OH"
+PLN,Pellston Regional Airport of Emmet County Airport,9020.0,26047,37950,"Petoskey, MI",,
+PNS,Pensacola International Airport,419120.0,12033,37860,"Pensacola-Ferry Pass-Brent, FL",,
+PPG,Pago Pago International Airport,9410.0,60050,,,,
+PQI,Presque Isle International Airport,11060.0,23003,,,,
+PRC,Prescott Regional Airport - Ernest A. Love Field,4290.0,04025,39150,"Prescott Valley-Prescott, AZ",,
+PSC,Tri Cities Airport,204030.0,53021,28420,"Kennewick-Richland, WA",314,"Kennewick-Richland-Walla Walla, WA"
+PSE,Mercedita International Airport,28100.0,72113,38660,"Ponce, PR",434,"Ponce-Coamo, PR"
+PSG,Petersburg James A Johnson Airport,6080.0,02195,,,,
+PSM,Portsmouth International Airport at Pease,37700.0,33015,14460,"Boston-Cambridge-Newton, MA-NH",148,"Boston-Worcester-Providence, MA-RI-NH"
+PSP,Palm Springs International Airport,220940.0,06065,40140,"Riverside-San Bernardino-Ontario, CA",348,"Los Angeles-Long Beach, CA"
+PUB,Pueblo Memorial Airport,320.0,08101,39380,"Pueblo, CO",444,"Pueblo-Cañon City, CO"
+PUW,Pullman-Moscow Regional Airport,29480.0,53075,39420,"Pullman, WA",446,"Pullman-Moscow, WA-ID"
+PVC,Provincetown Municipal Airport,150.0,25001,12700,"Barnstable Town, MA",148,"Boston-Worcester-Providence, MA-RI-NH"
+PVD,Rhode Island T. F. Green International Airport,817910.0,44003,39300,"Providence-Warwick, RI-MA",148,"Boston-Worcester-Providence, MA-RI-NH"
+PVU,Provo Municipal Airport,239440.0,49049,39340,"Provo-Orem-Lehi, UT",482,"Salt Lake City-Provo-Orem, UT-ID"
+PWM,Portland International Jetport,369590.0,23005,38860,"Portland-South Portland, ME",438,"Portland-Lewiston-South Portland, ME"
+RAP,Rapid City Regional Airport,146040.0,46103,39660,"Rapid City, SD",452,"Rapid City-Spearfish, SD"
+RDD,Redding Municipal Airport,35510.0,06089,39820,"Redding, CA",454,"Redding-Red Bluff, CA"
+RDM,Roberts Field,215740.0,41017,13460,"Bend, OR",,
+RDU,Raleigh-Durham International Airport,2665900.0,37183,39580,"Raleigh-Cary, NC",450,"Raleigh-Durham-Cary, NC"
+RFD,Chicago Rockford International Airport,74240.0,17201,40420,"Rockford, IL",466,"Rockford-Freeport-Rochelle, IL"
+RHI,Rhinelander Oneida County Airport,10200.0,55085,,,,
+RIC,Richmond International Airport,933880.0,51087,40060,"Richmond, VA",,
+RIW,Central Wyoming Regional Airport,11500.0,56013,40180,"Riverton, WY",,
+RKD,Knox County Regional Airport,450.0,23013,,,,
+RKS,Southwest Wyoming Regional Airport,12010.0,56037,40540,"Rock Springs, WY",,
+RNO,Reno Tahoe International Airport,657520.0,32031,39900,"Reno, NV",456,"Reno-Carson City-Gardnerville Ranchos, NV-CA"
+ROA,Roanoke–Blacksburg Regional Airport,159140.0,51770,40220,"Roanoke, VA",,
+ROC,Frederick Douglass Greater Rochester International Airport,520690.0,36055,40380,"Rochester, NY",464,"Rochester-Batavia-Seneca Falls, NY"
+ROW,Roswell Air Center Airport,19180.0,35005,40740,"Roswell, NM",,
+RST,Rochester International Airport,29730.0,27109,40340,"Rochester, MN",462,"Rochester-Austin-Winona, MN"
+RSW,Southwest Florida International Airport,942420.0,12071,15980,"Cape Coral-Fort Myers, FL",163,"Cape Coral-Fort Myers-Naples, FL"
+RUT,Rutland - Southern Vermont Regional Airport,460.0,50021,40860,"Rutland, VT",,
+SAF,Santa Fe Municipal Airport,49540.0,35049,42140,"Santa Fe, NM",105,"Albuquerque-Santa Fe-Los Alamos, NM"
+SAN,San Diego International Airport,3381580.0,06073,41740,"San Diego-Chula Vista-Carlsbad, CA",,
+SAT,San Antonio International Airport,1669220.0,48029,41700,"San Antonio-New Braunfels, TX",484,"San Antonio-New Braunfels-Kerrville, TX"
+SAV,Savannah Hilton Head International Airport,464150.0,13051,42340,"Savannah, GA",496,"Savannah-Hinesville-Statesboro, GA"
+SBA,Santa Barbara Municipal Airport,229400.0,06083,42200,"Santa Maria-Santa Barbara, CA",,
+SBD,San Bernardino International Airport,7210.0,06071,40140,"Riverside-San Bernardino-Ontario, CA",348,"Los Angeles-Long Beach, CA"
+SBN,South Bend International Airport,211370.0,18141,43780,"South Bend-Mishawaka, IN-MI",515,"South Bend-Elkhart-Mishawaka, IN-MI"
+SBP,San Luis County Regional Airport,146260.0,06079,42020,"San Luis Obispo-Paso Robles, CA",,
+SBY,Salisbury Ocean City Wicomico Regional Airport,29400.0,24045,41540,"Salisbury, MD",480,"Salisbury-Ocean Pines, MD"
+SCC,Deadhorse Airport,4560.0,02185,,,,
+SCE,State College Regional Airport,59150.0,42027,44300,"State College, PA",524,"State College-DuBois, PA"
+SCK,Stockton Metropolitan Airport,34850.0,06077,44700,"Stockton-Lodi, CA",488,"San Jose-San Francisco-Oakland, CA"
+SDF,Louisville Muhammad Ali International Airport,804260.0,21111,31140,"Louisville/Jefferson County, KY-IN",350,"Louisville/Jefferson County--Elizabethtown, KY-IN"
+SDP,Sand Point Airport,10.0,02013,,,,
+SDY,Sidney - Richland Regional Airport,340.0,30083,,,,
+SEA,Seattle–Tacoma International Airport,5462800.0,53033,42660,"Seattle-Tacoma-Bellevue, WA",500,"Seattle-Tacoma, WA"
+SFB,Orlando Sanford International Airport,306530.0,12117,36740,"Orlando-Kissimmee-Sanford, FL",422,"Orlando-Lakeland-Deltona, FL"
+SFO,San Francisco International Airport,4851150.0,06081,41860,"San Francisco-Oakland-Fremont, CA",488,"San Jose-San Francisco-Oakland, CA"
+SGF,Springfield Branson National Airport,280340.0,29077,44180,"Springfield, MO",,
+SGU,St George Regional Airport,55050.0,49053,41100,"St. George, UT",,
+SGY,Skagway Airport,0.0,02230,,,,
+SHD,Shenandoah Valley Regional Airport,2410.0,51015,44420,"Staunton-Stuarts Draft, VA",277,"Harrisonburg-Staunton-Stuarts Draft, VA"
+SHR,Sheridan County Airport,11310.0,56033,43260,"Sheridan, WY",,
+SHV,Shreveport Regional Airport,148930.0,22017,43340,"Shreveport-Bossier City, LA",508,"Shreveport-Bossier City-Minden, LA"
+SIT,Sitka Rocky Gutierrez Airport,21640.0,02220,,,,
+SJC,Mineta San Jose International Airport,1902610.0,06085,41940,"San Jose-Sunnyvale-Santa Clara, CA",488,"San Jose-San Francisco-Oakland, CA"
+SJT,San Angelo Regional Mathis Field,20140.0,48451,41660,"San Angelo, TX",,
+SJU,Luis Munoz Marin International Airport,905910.0,72031,41980,"San Juan-Bayamón-Caguas, PR",490,"San Juan-Bayamón, PR"
+SLC,Salt Lake City International Airport,3039450.0,49035,41620,"Salt Lake City-Murray, UT",482,"Salt Lake City-Provo-Orem, UT-ID"
+SLE,Salem-Willamette Valley Airport/McNary Field,11850.0,41047,41420,"Salem, OR",440,"Portland-Vancouver-Salem, OR-WA"
+SLK,Adirondack Regional Airport,200.0,36033,,,,
+SLN,Salina Municipal Airport,9060.0,20169,41460,"Salina, KS",,
+SMF,Sacramento International Airport,2630380.0,06067,40900,"Sacramento-Roseville-Folsom, CA",472,"Sacramento-Roseville, CA"
+SMX,Santa Maria Public Airport Captain G Allan Hancock Field,7000.0,06083,42200,"Santa Maria-Santa Barbara, CA",,
+SNA,John Wayne Orange County International Airport,1517370.0,06059,31080,"Los Angeles-Long Beach-Anaheim, CA",348,"Los Angeles-Long Beach, CA"
+SNP,St Paul Island Airport,10.0,02016,,,,
+SOW,Show Low Regional Airport,400.0,04017,43320,"Show Low, AZ",,
+SPI,Abraham Lincoln Capital Airport,22430.0,17167,44100,"Springfield, IL",522,"Springfield-Jacksonville-Lincoln, IL"
+SPN,Saipan International Airport,9670.0,69110,,,,
+SPS,Wichita Falls Municipal Airport / Sheppard Air Force Base,9190.0,48485,48660,"Wichita Falls, TX",,
+SRQ,Sarasota Bradenton International Airport,409920.0,12081,35840,"North Port-Bradenton-Sarasota, FL",412,"North Port-Bradenton, FL"
+SSB,Christiansted Harbor Seaplane Base,0.0,78010,,,,
+STC,Saint Cloud Regional Airport,16200.0,27141,33460,"Minneapolis-St. Paul-Bloomington, MN-WI",378,"Minneapolis-St. Paul, MN-WI"
+STL,St. Louis Lambert International Airport,2302730.0,29189,41180,"St. Louis, MO-IL",476,"St. Louis-St. Charles-Farmington, MO-IL"
+STS,Charles M. Schulz Sonoma County Airport,165190.0,06097,42220,"Santa Rosa-Petaluma, CA",,
+STT,Cyril E. King Airport,49610.0,78030,,,,
+STX,Henry E. Rohlsen Airport,32640.0,78010,,,,
+SUN,Friedman Memorial Airport,24830.0,16013,25200,"Hailey, ID",,
+SUX,Sioux Gateway Airport / Brigadier General Bud Day Field,8120.0,19193,43580,"Sioux City, IA-NE-SD",512,"Sioux City-Le Mars, IA-NE-SD"
+SWF,New York Stewart International Airport,54080.0,36071,28880,"Kiryas Joel-Poughkeepsie-Newburgh, NY",408,"New York-Newark, NY-NJ-CT-PA"
+SWO,Stillwater Regional Airport,15260.0,40119,44660,"Stillwater, OK",,
+SYR,Syracuse Hancock International Airport,529380.0,36067,45060,"Syracuse, NY",532,"Syracuse-Auburn, NY"
+TBN,Waynesville-St. Robert Regional Airport-Forney Field,570.0,29169,22780,"Fort Leonard Wood, MO",,
+TEX,Telluride Regional Airport,210.0,08113,,,,
+TLH,Tallahassee International Airport,164100.0,12073,45220,"Tallahassee, FL",533,"Tallahassee-Bainbridge, FL-GA"
+TOL,Eugene F. Kranz Toledo Express Airport,30880.0,39095,45780,"Toledo, OH",,
+TPA,Tampa International Airport,2967590.0,12057,45300,"Tampa-St. Petersburg-Clearwater, FL",,
+TRI,Tri-Cities Regional TN/VA Airport,101340.0,47163,28700,"Kingsport-Bristol, TN-VA",304,"Johnson City-Kingsport-Bristol, TN-VA"
+TSM,Taos Regional Airport,0.0,35055,45340,"Taos, NM",,
+TTN,Trenton Mercer Airport,99730.0,34021,45940,"Trenton-Princeton, NJ",408,"New York-Newark, NY-NJ-CT-PA"
+TUL,Tulsa International Airport,640760.0,40143,46140,"Tulsa, OK",538,"Tulsa-Bartlesville-Muskogee, OK"
+TUP,Tupelo Regional Airport,750.0,28081,46180,"Tupelo, MS",539,"Tupelo-Corinth, MS"
+TUS,Tucson International Airport,609060.0,04019,46060,"Tucson, AZ",536,"Tucson-Nogales, AZ"
+TVC,Cherry Capital Airport,132490.0,26055,45900,"Traverse City, MI",,
+TVF,Thief River Falls Regional Airport,570.0,27113,,,,
+TWF,Joslin Field Magic Valley Regional Airport,15580.0,16083,46300,"Twin Falls, ID",,
+TXK,Texarkana Regional Airport (Webb Field),16300.0,05091,45500,"Texarkana, TX-AR",,
+TYR,Tyler Pounds Regional Airport,24190.0,48423,46340,"Tyler, TX",540,"Tyler-Jacksonville, TX"
+TYS,McGhee Tyson Airport,628210.0,47009,28940,"Knoxville, TN",315,"Knoxville-Morristown-Sevierville, TN"
+UIN,Quincy Regional Airport Baldwin Field,360.0,17001,39500,"Quincy, IL-MO",448,"Quincy-Hannibal, IL-MO"
+USA,Concord-Padgett Regional Airport,66990.0,37025,16740,"Charlotte-Concord-Gastonia, NC-SC",172,"Charlotte-Concord, NC-SC"
+VCT,Victoria Regional Airport,7630.0,48469,47020,"Victoria, TX",544,"Victoria-Port Lavaca, TX"
+VDZ,Valdez Pioneer Field,10.0,02063,,,,
+VEL,Vernal Regional Airport,1730.0,49047,46860,"Vernal, UT",,
+VLD,Valdosta Regional Airport,23130.0,13185,46660,"Valdosta, GA",,
+VPS,Destin-Fort Walton Beach Airport,189080.0,12091,18880,"Crestview-Fort Walton Beach-Destin, FL",,
+VQS,Antonio Rivera Rodriguez Airport,100.0,72147,,,,
+VRB,Vero Beach Regional Airport,23750.0,12061,42680,"Sebastian-Vero Beach-West Vero Corridor, FL",370,"Miami-Port St. Lucie-Fort Lauderdale, FL"
+WRG,Wrangell Airport,4380.0,02275,,,,
+WYS,Yellowstone Airport,310.0,30031,14580,"Bozeman, MT",,
+XNA,Northwest Arkansas National Airport,496650.0,05007,22220,"Fayetteville-Springdale-Rogers, AR",,
+XWA,Williston Basin International Airport,44200.0,38105,48780,"Williston, ND",,
+YAK,Yakutat Airport,1790.0,02282,,,,
+YKM,Yakima Air Terminal McAllister Field,20120.0,53077,49420,"Yakima, WA",,
+YUM,Yuma International Airport / Marine Corps Air Station Yuma,27330.0,04027,49740,"Yuma, AZ",,
