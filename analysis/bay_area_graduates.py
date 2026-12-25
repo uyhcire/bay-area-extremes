@@ -14,7 +14,7 @@ Bay Area = CBSAs 41860 (San Francisco-Oakland), 41940 (San Jose), 42220 (Santa R
   wk_med     median usual weekly earnings, full-time (35+ usual hours) wage & salary workers, earnings not
              imputed (PWORWGT). A median is exact under top-coding while fewer than half are top-coded.
 """
-import gzip, io, os, sys
+import gzip, io, os, sys, zipfile
 from concurrent.futures import ThreadPoolExecutor
 import numpy as np, pandas as pd
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -44,7 +44,12 @@ def month(ym):
         raw = b.fetch(stem + ".dat.gz")
         if raw is None:
             return None
-        d = pd.read_fwf(io.BytesIO(gzip.decompress(raw)), colspecs=[(a - 1, z) for a, z in POS.values()], names=list(POS), header=None)
+        if raw[:2] == b"\x1f\x8b":
+            raw = gzip.decompress(raw)
+        else:                                   # the server sometimes rejects one .dat.gz; the .zip holds the same file
+            z = zipfile.ZipFile(io.BytesIO(b.fetch(stem + ".zip")))
+            raw = z.read(z.namelist()[0])
+        d = pd.read_fwf(io.BytesIO(raw), colspecs=[(a - 1, z) for a, z in POS.values()], names=list(POS), header=None)
     d = d.apply(pd.to_numeric, errors="coerce")
     d = d[d.prtage.between(18, 64) & (d.pwcmpwgt > 0) & ((d.peeduca == 39) | (d.peeduca >= 43))]
     o = pd.DataFrame({"year": y, "month": m, "bay": d.gtcbsa.isin(BAY), "cbsa": d.gtcbsa.where(d.gtcbsa.isin(BAY), 0).astype("int32"),
