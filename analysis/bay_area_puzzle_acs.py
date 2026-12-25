@@ -543,10 +543,37 @@ def analyze():
     print(t1[(t1.edu == "ba_plus") & t1.region.isin(["bay_area", "us_ex_bay", "rest_of_ca"])].pivot(index="period", columns="region", values="unemp_rate").round(2))
 
 
+def composition():
+    """Is 'Bay Area above benchmark' specific to graduates? Shift-share on the education mix of the labour force.
+    Reads the unemployment table written by analyze()."""
+    t = pd.read_csv(os.path.join(OUT, "bay_area_puzzle_acs_unemployment_by_region_edu.csv"))
+    edus = ["lt_hs", "hs_only", "some_college", "ba_plus"]
+    rows = []
+    for p in sorted(t.period.unique()):
+        b = t[(t.region == "bay_area") & (t.period == p)].set_index("edu")
+        u = t[(t.region == "us_ex_bay") & (t.period == p)].set_index("edu")
+        sb = b.wtd_lf_per_year[edus] / b.wtd_lf_per_year[edus].sum()
+        su = u.wtd_lf_per_year[edus] / u.wtd_lf_per_year[edus].sum()
+        rows.append(dict(period=p, bay_all=b.unemp_rate["all"], us_all=u.unemp_rate["all"],
+                         bay_grad_share_lf=100 * sb["ba_plus"], us_grad_share_lf=100 * su["ba_plus"],
+                         bay_rates_at_us_mix=float((b.unemp_rate[edus] * su).sum()),
+                         us_rates_at_bay_mix=float((u.unemp_rate[edus] * sb).sum()),
+                         gap_actual=b.unemp_rate["all"] - u.unemp_rate["all"],
+                         gap_within_edu_at_us_mix=float(((b.unemp_rate[edus] - u.unemp_rate[edus]) * su).sum()),
+                         gap_from_mix=float((u.unemp_rate[edus] * (sb - su)).sum())
+                         + float(((b.unemp_rate[edus] - u.unemp_rate[edus]) * (sb - su)).sum())))
+    c = pd.DataFrame(rows)
+    c.to_csv(os.path.join(OUT, "bay_area_puzzle_acs_composition_counterfactual.csv"), index=False)
+    return c
+
+
 if __name__ == "__main__":
     cmd = sys.argv[1] if len(sys.argv) > 1 else "analyze"
     if cmd == "build":
         for y in ([int(a) for a in sys.argv[2:]] or YEARS):
             build_year(y)
+    elif cmd == "composition":
+        print(composition().round(2).to_string(index=False))
     else:
         analyze()
+        composition()
