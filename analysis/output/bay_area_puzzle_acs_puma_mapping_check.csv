@@ -1,0 +1,17 @@
+vintage,region,n_pumas,n_pumas_not_fully_inside,n_pumas_partly_inside_but_excluded,min_tract_share_of_included
+2010,bay_area,55,0,0,1.0
+2010,sf_sm_sc,27,0,0,1.0
+2010,los_angeles,87,0,0,1.0
+2010,nyc,55,0,0,1.0
+2010,ny_metro,145,0,0,1.0
+2010,boston,33,3,3,0.6666666666666666
+2010,seattle,29,0,0,1.0
+2010,austin,14,0,0,1.0
+2020,bay_area,62,0,0,1.0
+2020,sf_sm_sc,29,0,0,1.0
+2020,los_angeles,91,0,0,1.0
+2020,nyc,55,0,0,1.0
+2020,ny_metro,147,1,0,0.7272727272727273
+2020,boston,35,0,0,1.0
+2020,seattle,32,0,0,1.0
+2020,austin,15,0,0,1.0
