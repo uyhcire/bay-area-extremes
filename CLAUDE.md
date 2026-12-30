@@ -40,6 +40,7 @@ were verified working from this repo's environment on 2026-05-31.
 | Life exp.     | No         | `https://ftp.cdc.gov/pub/.../NVSS/USALEEP/CSV/<ST>_A.CSV` (tract)         |
 | CA DOF pop.   | No         | `https://dof.ca.gov/.../estimates-e1/E-1_<year>_InternetVersion.xlsx`     |
 | IPUMS         | **Yes**    | Extract API via `ipumspy` (free key from `account.ipums.org/api_keys`)    |
+| Philly RTDSM  | No         | `https://www.philadelphiafed.org/-/media/frbp/assets/surveys-and-data/real-time-data/data-files/xlsx/<series>qvqd.xlsx` |
 
 \* The official JSON APIs (Census Data API, FRED API, Census BDS timeseries)
 require a free key, but there are key-free bulk/CSV routes that cover most
@@ -81,6 +82,7 @@ scripts/download_cdph_vital.sh [DATASET_SLUG ...]           # CDPH deaths + birt
 scripts/download_life_expectancy_tract.sh [ST]              # USALEEP tract life expectancy, default CA
 scripts/download_dof_population.sh                          # CA DOF E-1 city/county population
 scripts/download_ipums.sh [SAMPLE] [COLLECTION]            # needs IPUMS_API_KEY + ipumspy
+scripts/download_rtdsm.sh [SERIES ...]                      # US real GDP + components as first published (vintages)
 ```
 
 Each script's header comment documents its arguments and examples.
@@ -580,6 +582,24 @@ series or NHGIS small-area tables.
 > live `IPUMS_API_KEY` — the extract submitted, built server-side, and
 > downloaded (`usa_00001.dat.gz` ~76 MB + DDI), parsing to 3,373,378 person
 > records nationally (391,171 in California) across the 15 default variables.
+
+---
+
+## Philadelphia Fed Real-Time Data Set (RTDSM)
+
+No key. US national real GDP and expenditure components **as published at each
+quarterly vintage since 1965Q4**, for studying first prints against revisions.
+One workbook per series; rows are observation quarters, columns are vintages
+(`ROUTPUT25Q2` = the data as of mid-May 2025). The last non-empty cell in a
+vintage column is the first print of the prior quarter.
+
+```bash
+scripts/download_rtdsm.sh    # routput rcon rinvbf rinvresid rinvchi rex rimp rg
+```
+
+ALFRED vintage CSVs (`fredgraph.csv?...&vintage_date=`) are not reachable from
+this environment; RTDSM is the working route. Used by
+`analysis/gdp_import_inventory/` (see its README).
 
 ---
 
